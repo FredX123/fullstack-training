@@ -1,0 +1,377 @@
+{
+  "java_version": "java version \"21.0.9\" 2025-10-21 LTS\nJava(TM) SE Runtime Environment (build 21.0.9+7-LTS-338)\nJava HotSpot(TM) 64-Bit Server VM (build 21.0.9+7-LTS-338, mixed mode, sharing)",
+  "release": 21,
+  "sources_compiled": 34,
+  "cases": 73,
+  "passed": 73,
+  "include_private": false,
+  "compiler_warnings": "",
+  "results": [
+    {
+      "class": "Welcome",
+      "case": "welcome",
+      "passed": true
+    },
+    {
+      "class": "Registration",
+      "case": "primitive-copy",
+      "passed": true
+    },
+    {
+      "class": "SpaceStory",
+      "case": "multiword",
+      "passed": true
+    },
+    {
+      "class": "TokenAndLine",
+      "case": "consume-newline",
+      "passed": true
+    },
+    {
+      "class": "TicketOrder",
+      "case": "seven",
+      "passed": true
+    },
+    {
+      "class": "TicketOrder",
+      "case": "empty",
+      "passed": true
+    },
+    {
+      "class": "AdmissionDraw",
+      "case": "-1",
+      "passed": true
+    },
+    {
+      "class": "AdmissionDraw",
+      "case": "0",
+      "passed": true
+    },
+    {
+      "class": "AdmissionDraw",
+      "case": "11",
+      "passed": true
+    },
+    {
+      "class": "AdmissionDraw",
+      "case": "12",
+      "passed": true
+    },
+    {
+      "class": "AdmissionDraw",
+      "case": "64",
+      "passed": true
+    },
+    {
+      "class": "AdmissionDraw",
+      "case": "65",
+      "passed": true
+    },
+    {
+      "class": "GrowthReport",
+      "case": "annual",
+      "passed": true
+    },
+    {
+      "class": "GrowthReport",
+      "case": "bad-period",
+      "passed": true
+    },
+    {
+      "class": "ContactLabel",
+      "case": "split",
+      "passed": true
+    },
+    {
+      "class": "ContactLabel",
+      "case": "no-domain",
+      "passed": true
+    },
+    {
+      "class": "ContactLabel",
+      "case": "no-name",
+      "passed": true
+    },
+    {
+      "class": "UnitConverter",
+      "case": "kg-lb",
+      "passed": true
+    },
+    {
+      "class": "UnitConverter",
+      "case": "lb-kg",
+      "passed": true
+    },
+    {
+      "class": "UnitConverter",
+      "case": "km-mi",
+      "passed": true
+    },
+    {
+      "class": "UnitConverter",
+      "case": "mi-km",
+      "passed": true
+    },
+    {
+      "class": "UnitConverter",
+      "case": "c-f",
+      "passed": true
+    },
+    {
+      "class": "UnitConverter",
+      "case": "f-c",
+      "passed": true
+    },
+    {
+      "class": "UnitConverter",
+      "case": "x",
+      "passed": true
+    },
+    {
+      "class": "Calculator",
+      "case": "add",
+      "passed": true
+    },
+    {
+      "class": "Calculator",
+      "case": "subtract",
+      "passed": true
+    },
+    {
+      "class": "Calculator",
+      "case": "multiply",
+      "passed": true
+    },
+    {
+      "class": "Calculator",
+      "case": "divide",
+      "passed": true
+    },
+    {
+      "class": "Calculator",
+      "case": "zero",
+      "passed": true
+    },
+    {
+      "class": "Calculator",
+      "case": "unknown",
+      "passed": true
+    },
+    {
+      "class": "GuessingGame",
+      "case": "win",
+      "passed": true
+    },
+    {
+      "class": "GuessingGame",
+      "case": "misses",
+      "passed": true
+    },
+    {
+      "class": "GuessingGame",
+      "case": "out-of-range",
+      "passed": true
+    },
+    {
+      "class": "GuessingGame",
+      "case": "eof",
+      "passed": true
+    },
+    {
+      "class": "SeatGrid",
+      "case": "grid",
+      "passed": true
+    },
+    {
+      "class": "MethodWorkshop",
+      "case": "pass-by-value",
+      "passed": true
+    },
+    {
+      "class": "BalanceMenu",
+      "case": "menu",
+      "passed": true
+    },
+    {
+      "class": "BalanceMenu",
+      "case": "overflow",
+      "passed": true
+    },
+    {
+      "class": "DiceReport",
+      "case": "three",
+      "passed": true
+    },
+    {
+      "class": "DiceReport",
+      "case": "invalid",
+      "passed": true
+    },
+    {
+      "class": "WorkshopSearch",
+      "case": "found",
+      "passed": true
+    },
+    {
+      "class": "WorkshopSearch",
+      "case": "empty",
+      "passed": true
+    },
+    {
+      "class": "ScienceQuiz",
+      "case": "all-correct",
+      "passed": true
+    },
+    {
+      "class": "ScienceQuiz",
+      "case": "all-wrong",
+      "passed": true
+    },
+    {
+      "class": "RockPaperScissors",
+      "case": "win",
+      "passed": true
+    },
+    {
+      "class": "RockPaperScissors",
+      "case": "invalid",
+      "passed": true
+    },
+    {
+      "class": "SymbolGame",
+      "case": "pair",
+      "passed": true
+    },
+    {
+      "class": "SymbolGame",
+      "case": "invalid",
+      "passed": true
+    },
+    {
+      "class": "ExhibitDemo",
+      "case": "alias",
+      "passed": true
+    },
+    {
+      "class": "BadgeDemo",
+      "case": "null-slot",
+      "passed": true
+    },
+    {
+      "class": "NotificationDemo",
+      "case": "dispatch",
+      "passed": true
+    },
+    {
+      "class": "DispatchDemo",
+      "case": "square",
+      "passed": true
+    },
+    {
+      "class": "DispatchDemo",
+      "case": "circle",
+      "passed": true
+    },
+    {
+      "class": "DispatchDemo",
+      "case": "unknown",
+      "passed": true
+    },
+    {
+      "class": "OwnershipDemo",
+      "case": "invariant",
+      "passed": true
+    },
+    {
+      "class": "AttendanceList",
+      "case": "remove-value",
+      "passed": true
+    },
+    {
+      "class": "TextFiles",
+      "case": "valid",
+      "passed": true
+    },
+    {
+      "class": "TextFiles",
+      "case": "malformed",
+      "passed": true
+    },
+    {
+      "class": "WavPlayer",
+      "case": "inspect",
+      "passed": true
+    },
+    {
+      "class": "WavPlayer",
+      "case": "bad-format",
+      "passed": true
+    },
+    {
+      "class": "WordGame",
+      "case": "win",
+      "passed": true
+    },
+    {
+      "class": "WordGame",
+      "case": "repeat-invalid",
+      "passed": true
+    },
+    {
+      "class": "WordGame",
+      "case": "no-words",
+      "passed": true
+    },
+    {
+      "class": "DateReport",
+      "case": "fixed-clock",
+      "passed": true
+    },
+    {
+      "class": "Countdown",
+      "case": "short",
+      "passed": true
+    },
+    {
+      "class": "Countdown",
+      "case": "invalid",
+      "passed": true
+    },
+    {
+      "class": "TypesAndMaps",
+      "case": "typed",
+      "passed": true
+    },
+    {
+      "class": "WorkerDemo",
+      "case": "joined-counter",
+      "passed": true
+    },
+    {
+      "class": "AlarmClock",
+      "case": "fixed-checks",
+      "passed": true
+    },
+    {
+      "class": "AlarmClock",
+      "case": "bounded-ring",
+      "passed": true
+    },
+    {
+      "class": "AlarmClock",
+      "case": "cancel",
+      "passed": true
+    },
+    {
+      "class": "AlarmClock",
+      "case": "invalid",
+      "passed": true
+    },
+    {
+      "class": "StreamReport",
+      "case": "pipeline",
+      "passed": true
+    }
+  ],
+  "audio_limitation": "Audio decoding tested; audible playback and real-time accuracy not verified."
+}

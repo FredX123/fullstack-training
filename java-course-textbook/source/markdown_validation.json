@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "errors": [],
+  "markdown_files_checked": 72,
+  "links_checked": 2598,
+  "chapters": 28,
+  "video_segments": 71,
+  "exercise_count": 168,
+  "runnable_listings": 34,
+  "mermaid_diagrams": 16,
+  "textbook_whitespace_tokens": 56311,
+  "quick_reference_whitespace_tokens": 3633,
+  "limitations": [
+    "External links are structurally checked, not all fetched.",
+    "Mermaid source is preserved; rendering depends on the Markdown viewer.",
+    "These counts include code/markup and are not prose-only word counts."
+  ],
+  "classroom_flow_checked": 28,
+  "separate_worksheets_checked": 28,
+  "include_private": false,
+  "material_language": "English",
+  "english_only_files_checked": 119,
+  "preview_navigation_policy": "File-only links between documents; Markdown heading links within each document"
+}

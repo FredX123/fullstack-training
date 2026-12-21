@@ -1,0 +1,994 @@
+{
+  "status": "approved",
+  "baseline_java": 21,
+  "instructor_java_reported_in_captions": 23,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Your first Java program",
+      "video_segments": [
+        1
+      ],
+      "prerequisites": "Basic file and folder use",
+      "study_minutes": 60,
+      "sections": [
+        "What source code, bytecode, the JVM, and the JDK do",
+        "Installing a JDK and using IntelliJ IDEA",
+        "The class, main method, statements, comments, and printing",
+        "Compiling and running from Windows and macOS terminals (supplement)"
+      ],
+      "original_examples": [
+        "Print a three-line visitor welcome card"
+      ],
+      "diagrams": [
+        "Source file to compiler to bytecode to JVM; JDK/runtime relationship"
+      ],
+      "slug": "your-first-java-program",
+      "classroom": {
+        "prepare": [
+          "JDK 21, an editor and a terminal; the student should know how to save a file.",
+          "Run java -version and javac -version. Resolve missing tools before the lesson.",
+          "Open Welcome.java beside the terminal and prepare a disposable copy for demonstration edits."
+        ],
+        "prediction": "Before running: how many lines will these three println calls display, and in what order?",
+        "demonstration": "Change one message in the copy. Save and run the old class before recompiling, then rebuild and run. Finally remove and repair one semicolon.",
+        "exit": "The student can independently save, compile and run a two-line program, and distinguish source, class files and output."
+      }
+    },
+    {
+      "number": 2,
+      "title": "Values, types, and variables",
+      "video_segments": [
+        2
+      ],
+      "prerequisites": "Chapter 1",
+      "study_minutes": 75,
+      "sections": [
+        "Declaration, initialization, assignment, and naming",
+        "int, double, char, boolean, and String",
+        "Primitive values and references",
+        "All eight primitive types and conversions (supplement)"
+      ],
+      "original_examples": [
+        "Describe a community workshop registration"
+      ],
+      "diagrams": [
+        "Primitive value versus object reference"
+      ],
+      "slug": "values-types-and-variables",
+      "classroom": {
+        "prepare": [
+          "The student can run the Chapter 1 program.",
+          "Open Registration.java and draw separate boxes for guests and copiedGuests.",
+          "Have one int, double, char, boolean and String value ready; defer a full object model."
+        ],
+        "prediction": "When guests changes to 4, will copiedGuests change too?",
+        "demonstration": "Trace assignments, then change a type or quotation mark and inspect the compiler message. Compare string concatenation with and without arithmetic parentheses.",
+        "exit": "The student can choose types for a count, duration, room letter and confirmation flag, and explain primitive value copying."
+      }
+    },
+    {
+      "number": 3,
+      "title": "Console input and a story generator",
+      "video_segments": [
+        3,
+        4
+      ],
+      "prerequisites": "Chapters 1–2",
+      "study_minutes": 90,
+      "sections": [
+        "Importing and creating a Scanner",
+        "Tokens, whole lines, and the newline trap",
+        "Planning a small interactive program",
+        "Course project: Mad Libs; original story generator companion"
+      ],
+      "original_examples": [
+        "Read a visitor name and age",
+        "Generate a short space-travel story"
+      ],
+      "diagrams": [
+        "Input, processing, output flow"
+      ],
+      "slug": "console-input-and-story-generator",
+      "classroom": {
+        "prepare": [
+          "Review variables, assignment and string concatenation.",
+          "Open TokenAndLine.java and SpaceStory.java with an interactive terminal.",
+          "Prepare age 19 followed by Mina Chen on separate lines, and the multiword planet New Earth."
+        ],
+        "prediction": "Immediately after nextInt, does nextLine read the name or the remainder of the previous line?",
+        "demonstration": "Preserve a full name first. In a copy, remove the line-remainder read; ask the student to describe the symptom before identifying its cause.",
+        "exit": "The student can read full lines and explain the different input consumed by token and line methods."
+      }
+    },
+    {
+      "number": 4,
+      "title": "Arithmetic and shopping totals",
+      "video_segments": [
+        5,
+        6
+      ],
+      "prerequisites": "Chapter 3",
+      "study_minutes": 75,
+      "sections": [
+        "Arithmetic operators, remainder, and integer division",
+        "Assignment operators, increment, and evaluation order",
+        "Operator precedence and deliberate parentheses",
+        "Course project: shopping cart; original ticket-order calculator"
+      ],
+      "original_examples": [
+        "Calculate quantities, totals, and remaining seats"
+      ],
+      "diagrams": [
+        "Arithmetic trace table"
+      ],
+      "slug": "arithmetic-and-shopping-totals",
+      "classroom": {
+        "prepare": [
+          "The student can read a valid integer and print a result.",
+          "Open TicketOrder.java and calculate seven tickets at 1250 cents each by hand.",
+          "Keep quantity, unit price and total units visible on paper."
+        ],
+        "prediction": "What different questions do 7 / 3, 7 % 3 and 7 / 3.0 answer?",
+        "demonstration": "Compare the run with the hand calculation, then use zero tickets. Change a floating-point operand to an integer and predict the difference.",
+        "exit": "The student can distinguish integer division, remainder and floating-point division while keeping units consistent."
+      }
+    },
+    {
+      "number": 5,
+      "title": "Decisions and random values",
+      "video_segments": [
+        7,
+        8
+      ],
+      "prerequisites": "Chapter 4",
+      "study_minutes": 75,
+      "sections": [
+        "Boolean conditions, comparisons, if, else if, and else",
+        "Exclusive branches and boundary values",
+        "Random values and inclusive/exclusive bounds",
+        "Repeatable random demonstrations (supplement)"
+      ],
+      "original_examples": [
+        "Choose an admission category",
+        "Simulate a numbered prize draw"
+      ],
+      "diagrams": [
+        "Decision flowchart; random-bound comparison table"
+      ],
+      "slug": "decisions-and-random-values",
+      "classroom": {
+        "prepare": [
+          "Review comparisons, Boolean values and Chapter 4 arithmetic.",
+          "Open AdmissionDraw.java and prepare boundary inputs -1, 11, 12, 64 and 65.",
+          "Retain Random(42) for a reproducible demonstration."
+        ],
+        "prediction": "If the else-if order changes, could a negative age be classified as a child?",
+        "demonstration": "Check both sides of each threshold. Compare independent if statements with an exclusive chain, then explain the excluded random upper bound.",
+        "exit": "The student can choose boundary checks and explain random ranges and fixed seeds."
+      }
+    },
+    {
+      "number": 6,
+      "title": "Math utilities, formatted output, and growth calculations",
+      "video_segments": [
+        9,
+        10,
+        11
+      ],
+      "prerequisites": "Chapter 5",
+      "study_minutes": 120,
+      "sections": [
+        "Math constants and numerical methods",
+        "printf placeholders, precision, width, and alignment",
+        "Course project: compound interest; original savings-growth model",
+        "Floating-point limits, explicit locale, and educational money examples (supplement)"
+      ],
+      "original_examples": [
+        "Compute the length of a ramp",
+        "Print an aligned measurement report",
+        "Calculate growth from supplied inputs"
+      ],
+      "diagrams": [
+        "Format-specifier table; formula-to-code mapping"
+      ],
+      "slug": "math-formatting-and-growth",
+      "classroom": {
+        "prepare": [
+          "Review floating-point arithmetic, conditions and valid numeric input.",
+          "Open GrowthReport.java; prepare 1000 5 1 2 and an invalid compounding count of zero.",
+          "Write the meanings and units of P, r, n and t. Use a decimal point for input."
+        ],
+        "prediction": "If the input 5 means five percent, what value should r have in the formula?",
+        "demonstration": "Calculate annual growth by hand, then run the formatted report. Try zero rate and reject n=0 before calculation.",
+        "exit": "The student can map a formula to code and distinguish displayed precision from numerical representation."
+      }
+    },
+    {
+      "number": 7,
+      "title": "Nested decisions and working with text",
+      "video_segments": [
+        12,
+        13,
+        14
+      ],
+      "prerequisites": "Chapter 6",
+      "study_minutes": 105,
+      "sections": [
+        "Nested conditions and readable alternatives",
+        "String length, characters, case conversion, trimming, and equality",
+        "Finding text and taking substrings",
+        "Index boundaries, immutable strings, and missing delimiters"
+      ],
+      "original_examples": [
+        "Apply two independent visitor discounts",
+        "Split a deliberately simple contact label"
+      ],
+      "diagrams": [
+        "String index strip; equals versus identity comparison"
+      ],
+      "slug": "nested-decisions-and-strings",
+      "classroom": {
+        "prepare": [
+          "Review nested conditions, string variables and comparisons.",
+          "Open ContactLabel.java; prepare Mina@MUSEUM, Mina@ and @museum.",
+          "Draw string indices and mark the delimiter and substring boundaries."
+        ],
+        "prediction": "What does indexOf return when @ is absent? Can that result safely be used for slicing?",
+        "demonstration": "Predict all three paths. Compare equals with ==, then inspect the returned results of strip and case conversion.",
+        "exit": "The student can check for a delimiter before slicing and use content equality correctly."
+      }
+    },
+    {
+      "number": 8,
+      "title": "Conversions and conditional expressions",
+      "video_segments": [
+        15,
+        16,
+        17
+      ],
+      "prerequisites": "Chapter 7",
+      "study_minutes": 90,
+      "sections": [
+        "Course project: weight converter; original distance converter companion",
+        "The conditional operator as an expression",
+        "Course project: temperature converter; original unit-conversion companion",
+        "Formula direction, validation, and boundary checks"
+      ],
+      "original_examples": [
+        "Convert between kilometres and miles",
+        "Convert Celsius and Fahrenheit with explicit formulas"
+      ],
+      "diagrams": [
+        "Conversion-direction table; conditional-expression trace"
+      ],
+      "slug": "conversions-and-conditional-expressions",
+      "classroom": {
+        "prepare": [
+          "Review conditions, floating-point division and formula grouping.",
+          "Open UnitConverter.java; prepare c-f 0, f-c 212 and kg-lb 1.",
+          "Keep input unit, target unit and conversion direction beside the formulas."
+        ],
+        "prediction": "How does removing the parentheses from (f - 32) * 5.0 / 9.0 change its meaning?",
+        "demonstration": "Check two known temperature points, then a round trip. Compare a simple conditional expression with an if statement for readability.",
+        "exit": "The student can explain direction, offsets and unit labels, and distinguish expressions from statements."
+      }
+    },
+    {
+      "number": 9,
+      "title": "Switches, calculators, and combined conditions",
+      "video_segments": [
+        18,
+        19,
+        20
+      ],
+      "prerequisites": "Chapter 8",
+      "study_minutes": 105,
+      "sections": [
+        "Arrow switch rules and traditional fall-through",
+        "Course project: calculator; original four-operation calculator",
+        "Logical AND, OR, NOT, and short-circuit evaluation",
+        "Division by zero, unsupported operations, and meaningful errors"
+      ],
+      "original_examples": [
+        "Choose a delivery option",
+        "Evaluate an arithmetic operation",
+        "Check an allowed temperature interval"
+      ],
+      "diagrams": [
+        "Truth tables; statement versus expression comparison"
+      ],
+      "slug": "switches-calculator-and-logic",
+      "classroom": {
+        "prepare": [
+          "Review if/else, Boolean conditions and conditional expressions.",
+          "Open Calculator.java; prepare four operations, zero division and an unknown operator.",
+          "Have an AND/OR truth table and four interval boundary inputs ready."
+        ],
+        "prediction": "When right is zero, should every operation be rejected or only division?",
+        "demonstration": "Demonstrate one arrow-switch branch at a time. Use a null guard or interval check to explain short-circuit evaluation.",
+        "exit": "The student can cover every operation and express interval and division guards correctly."
+      }
+    },
+    {
+      "number": 10,
+      "title": "While loops and a guessing game",
+      "video_segments": [
+        21,
+        22
+      ],
+      "prerequisites": "Chapter 9",
+      "study_minutes": 90,
+      "sections": [
+        "Loop conditions, changing state, and termination",
+        "while versus do-while",
+        "Course project: number guessing; original bounded guessing companion",
+        "Attempts, feedback, and invalid choices"
+      ],
+      "original_examples": [
+        "Repeat a prompt until a valid range is entered",
+        "Run a number-guessing round"
+      ],
+      "diagrams": [
+        "Pre-test and post-test loop flowcharts"
+      ],
+      "slug": "while-loops-and-guessing-game",
+      "classroom": {
+        "prepare": [
+          "Review logical operators and random bounds.",
+          "Open GuessingGame.java with its fixed seed; prepare inputs 0, 5 and 1.",
+          "Draw separate attempts, won and secret columns; distinguish input count from valid-attempt count."
+        ],
+        "prediction": "Should rejecting zero increase attempts? When is the next loop condition checked?",
+        "demonstration": "Trace all three state values, then show a first-guess win, three misses and end-of-input. Compare while with do-while.",
+        "exit": "The student can explain progress and the distinct success, attempt-limit and EOF exits."
+      }
+    },
+    {
+      "number": 11,
+      "title": "Counted loops and nested repetition",
+      "video_segments": [
+        23,
+        24,
+        25
+      ],
+      "prerequisites": "Chapter 10",
+      "study_minutes": 90,
+      "sections": [
+        "for initialization, test, and update",
+        "break and continue",
+        "Nested loops and row/column reasoning",
+        "Off-by-one errors and hand tracing"
+      ],
+      "original_examples": [
+        "Print numbered seats",
+        "Draw a rectangle of characters"
+      ],
+      "diagrams": [
+        "Iteration trace; row/column grid"
+      ],
+      "slug": "for-loops-and-nested-repetition",
+      "classroom": {
+        "prepare": [
+          "The student can trace a while condition and counter update.",
+          "Open SeatGrid.java and draw a small two-by-three grid.",
+          "Prepare to compare the scopes of continue, break and return."
+        ],
+        "prediction": "Does an inner continue skip one seat or the whole outer row?",
+        "demonstration": "Predict coordinates and newlines, then change the excluded column. Trace both counters and the for update on a small grid.",
+        "exit": "The student can set correct bounds and newline placement and identify the loop affected by a jump."
+      }
+    },
+    {
+      "number": 12,
+      "title": "Methods, overloads, and scope",
+      "video_segments": [
+        26,
+        27,
+        28
+      ],
+      "prerequisites": "Chapter 11",
+      "study_minutes": 120,
+      "sections": [
+        "Parameters, arguments, return values, and void",
+        "Method signatures and overload selection",
+        "Local, block, instance, and static scope",
+        "Pass-by-value and method contracts (supplement)"
+      ],
+      "original_examples": [
+        "Extract reusable perimeter calculations",
+        "Compare overloaded receipt-formatting methods"
+      ],
+      "diagrams": [
+        "Call-frame diagram; overload versus override preview"
+      ],
+      "slug": "methods-overloading-and-scope",
+      "classroom": {
+        "prepare": [
+          "Review variables, call order and an array as a mutable box.",
+          "Open MethodWorkshop.java with a before/after state table.",
+          "Draw the width value, readings reference and array element separately."
+        ],
+        "prediction": "Does assigning a new parameter value affect the caller in the same way as mutating an array element?",
+        "demonstration": "Run both overloads, then trace change line by line. Discuss explicit method inputs and results instead of global variables.",
+        "exit": "The student can explain parameters, returns, overloading, scope and Java pass-by-value."
+      }
+    },
+    {
+      "number": 13,
+      "title": "Building programs from smaller methods",
+      "video_segments": [
+        29,
+        30
+      ],
+      "prerequisites": "Chapter 12",
+      "study_minutes": 150,
+      "sections": [
+        "Course project: banking; original educational balance-menu companion",
+        "Separating input, calculations, and display",
+        "Course project: dice roller; original dice-report companion",
+        "Tracing state changes and testing deterministic logic"
+      ],
+      "original_examples": [
+        "A menu that displays and adjusts an integer token balance",
+        "Roll dice and produce a text summary"
+      ],
+      "diagrams": [
+        "Menu control flow; method responsibility table"
+      ],
+      "slug": "balance-menu-and-dice-roller",
+      "classroom": {
+        "prepare": [
+          "The student can define and call small methods with returned results.",
+          "Open BalanceMenu.java and DiceReport.java; prepare show, deposit 25, withdraw 40, withdraw 999 and quit.",
+          "Keep a balance trace. Use integer play tokens rather than designing a real banking system."
+        ],
+        "prediction": "Should a rejected withdrawal of 999 change the balance?",
+        "demonstration": "Predict each menu transition. Discuss random generation, picture formatting and summation separately; test an invalid dice count.",
+        "exit": "The student validates before mutation and separates coordination, calculation and display."
+      }
+    },
+    {
+      "number": 14,
+      "title": "Arrays, input, and linear search",
+      "video_segments": [
+        31,
+        32,
+        33
+      ],
+      "prerequisites": "Chapter 13",
+      "study_minutes": 105,
+      "sections": [
+        "Creating fixed-size arrays and reading length",
+        "Indexed and enhanced-for traversal",
+        "Filling arrays from input",
+        "Linear search, absent values, and empty arrays"
+      ],
+      "original_examples": [
+        "Store and search workshop names"
+      ],
+      "diagrams": [
+        "Array indices and references; search trace"
+      ],
+      "slug": "arrays-input-and-linear-search",
+      "classroom": {
+        "prepare": [
+          "Review for loops, method arguments and string content comparison.",
+          "Open WorkshopSearch.java; prepare zero names, two names and an absent target.",
+          "Draw indices zero through length minus one, with -1 reserved for absence."
+        ],
+        "prediction": "How many search-body executions occur for an empty array? May an absent result be used directly as an index?",
+        "demonstration": "Demonstrate filling, first match and absence. Change < to <= in a copy and explain why absence often exposes that defect.",
+        "exit": "The student can fill an array, handle empty and absent cases, and distinguish position from identity."
+      }
+    },
+    {
+      "number": 15,
+      "title": "Varargs, two-dimensional arrays, and quizzes",
+      "video_segments": [
+        34,
+        35,
+        36
+      ],
+      "prerequisites": "Chapter 14",
+      "study_minutes": 120,
+      "sections": [
+        "Variable-length arguments and array-backed parameters",
+        "Arrays of arrays and rectangular or ragged data",
+        "Course project: quiz; original short science quiz",
+        "Keeping questions, options, and answers consistent"
+      ],
+      "original_examples": [
+        "Total an arbitrary number of measurements",
+        "Present a small multiple-choice quiz"
+      ],
+      "diagrams": [
+        "Two-dimensional array reference layout"
+      ],
+      "slug": "varargs-2d-arrays-and-quiz",
+      "classroom": {
+        "prepare": [
+          "Review array traversal, methods and basic scoring.",
+          "Open ScienceQuiz.java; prepare all-correct inputs 1/2 and all-wrong inputs 2/1.",
+          "Draw aligned questions, choices and answers, then a separate ragged array."
+        ],
+        "prediction": "Displayed choices start at one while indices start at zero. Where should that conversion happen?",
+        "demonstration": "Explain an empty varargs sum, then trace questions and options. After changing a question, check parallel-array alignment.",
+        "exit": "The student can use varargs, traverse each row by its own length and preserve quiz-data consistency."
+      }
+    },
+    {
+      "number": 16,
+      "title": "Games that combine methods, arrays, and decisions",
+      "video_segments": [
+        37,
+        38
+      ],
+      "prerequisites": "Chapter 15",
+      "study_minutes": 150,
+      "sections": [
+        "Course project: rock-paper-scissors; original companion game",
+        "Course project: slot machine; original symbol-match simulation",
+        "Representing state and writing a complete rule table",
+        "Separating random generation from outcome evaluation (supplement)"
+      ],
+      "original_examples": [
+        "Resolve rock-paper-scissors choices",
+        "Evaluate a symbol row using integer play tokens"
+      ],
+      "diagrams": [
+        "Complete win/draw/loss table; game state flow"
+      ],
+      "slug": "rock-paper-scissors-and-symbol-game",
+      "classroom": {
+        "prepare": [
+          "Review arrays, decisions, methods, loops and seeded randomness.",
+          "Open RockPaperScissors.java and SymbolGame.java with the complete nine-pair outcome table.",
+          "Use fictional tokens. Prepare triple, adjacent-pair, nonadjacent-pair and all-distinct symbol rows."
+        ],
+        "prediction": "With balance 20, stake 5 and gross payout 10, what is the new balance? Why not simply add ten?",
+        "demonstration": "Check deterministic rules before random choices. Use a nonadjacent pair to expose incomplete matching logic.",
+        "exit": "The student separates generation from evaluation and explains gross payout, net change and balance updates."
+      }
+    },
+    {
+      "number": 17,
+      "title": "Classes, objects, and construction",
+      "video_segments": [
+        39,
+        40,
+        41
+      ],
+      "prerequisites": "Chapter 16",
+      "study_minutes": 120,
+      "sections": [
+        "Classes, fields, methods, and individual object state",
+        "Constructors and this",
+        "Overloaded constructors and consistent initialization",
+        "References, aliases, and null (supplement)"
+      ],
+      "original_examples": [
+        "Model two independent museum exhibits",
+        "Create registration objects through alternative constructors"
+      ],
+      "diagrams": [
+        "Class versus instance; stack/heap conceptual model"
+      ],
+      "slug": "classes-objects-and-constructors",
+      "classroom": {
+        "prepare": [
+          "Review methods, copied references and Chapter 12 pass-by-value.",
+          "Open ExhibitDemo.java and draw first, second and alias references.",
+          "Contrast two new expressions with one reference assignment before introducing inheritance."
+        ],
+        "prediction": "After alias refers to first, how many objects change when alias.admit is called?",
+        "demonstration": "Trace both constructions, then explain this and constructor delegation. Change one exhibit and inspect the independent second exhibit.",
+        "exit": "The student distinguishes class, object, reference and alias, and explains constructor initialization."
+      }
+    },
+    {
+      "number": 18,
+      "title": "Object arrays and class-wide state",
+      "video_segments": [
+        42,
+        43
+      ],
+      "prerequisites": "Chapter 17",
+      "study_minutes": 90,
+      "sections": [
+        "Arrays containing references to objects",
+        "Traversing and modifying object state",
+        "Static fields and methods versus instance members",
+        "Null elements and the limits of shared mutable state"
+      ],
+      "original_examples": [
+        "Store exhibits in an array",
+        "Count constructed visitor badges"
+      ],
+      "diagrams": [
+        "Object-array references; class and instance state comparison"
+      ],
+      "slug": "object-arrays-and-static-members",
+      "classroom": {
+        "prepare": [
+          "The student can construct objects and call instance behavior.",
+          "Open BadgeDemo.java; draw three null slots before adding two objects.",
+          "Distinguish array length, occupied slots, distinct objects and cumulative construction count."
+        ],
+        "prediction": "Does new Badge[3] already call the Badge constructor three times?",
+        "demonstration": "Show null guards, instance visits and static created. Put the same object in two slots and inspect shared state.",
+        "exit": "The student distinguishes capacity from existing objects and explains static versus instance ownership."
+      }
+    },
+    {
+      "number": 19,
+      "title": "Inheritance, super, overriding, and toString",
+      "video_segments": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "prerequisites": "Chapter 18",
+      "study_minutes": 120,
+      "sections": [
+        "Is-a relationships and inherited behavior",
+        "Superclass construction with super",
+        "Overriding instance methods and using @Override",
+        "Object.toString and useful object descriptions",
+        "Inheritance versus composition trade-offs (supplement)"
+      ],
+      "original_examples": [
+        "Specialize a notification into email and screen messages"
+      ],
+      "diagrams": [
+        "Inheritance hierarchy; constructor-call order"
+      ],
+      "slug": "inheritance-super-and-overriding",
+      "classroom": {
+        "prepare": [
+          "Review constructors, instance methods, private state and references.",
+          "Open NotificationDemo.java and draw the superclass/subclass relationship.",
+          "Keep the roles of super(...), super.render(), @Override and toString separate."
+        ],
+        "prediction": "Why can render execute subclass behavior when the variable is declared as Notification?",
+        "demonstration": "Trace parent initialization, then compare overriding, overloading and inherited toString. Keep @Override so the compiler checks the intent.",
+        "exit": "The student explains is-a, parent construction and dynamic overriding without treating a hash as a unique ID."
+      }
+    },
+    {
+      "number": 20,
+      "title": "Abstract classes, interfaces, and polymorphism",
+      "video_segments": [
+        48,
+        49,
+        50,
+        51
+      ],
+      "prerequisites": "Chapter 19",
+      "study_minutes": 120,
+      "sections": [
+        "Abstraction and abstract classes",
+        "Interface contracts and implementations",
+        "Reference types versus actual object types",
+        "Dynamic dispatch and runtime-selected behavior",
+        "Overloading versus overriding revisited"
+      ],
+      "original_examples": [
+        "Render several shapes through a common contract",
+        "Choose a delivery strategy at runtime"
+      ],
+      "diagrams": [
+        "Interface implementations and dynamic dispatch; feature comparison table"
+      ],
+      "slug": "abstraction-interfaces-and-polymorphism",
+      "classroom": {
+        "prepare": [
+          "Complete Chapter 19 inheritance and overriding; distinguish declared reference type from actual object type.",
+          "Open DispatchDemo.java; prepare square, circle and an unknown name.",
+          "Draw Shape and Drawable references to the same concrete object."
+        ],
+        "prediction": "Why can a Drawable reference call draw but not directly call area on that same object?",
+        "demonstration": "Explain abstract-class and interface contracts, then let input select an object. Separate selection from shared display code.",
+        "exit": "The student calls different implementations through a common type and explains interface and abstract-class capabilities."
+      }
+    },
+    {
+      "number": 21,
+      "title": "Encapsulation and object relationships",
+      "video_segments": [
+        52,
+        53,
+        54
+      ],
+      "prerequisites": "Chapter 20",
+      "study_minutes": 105,
+      "sections": [
+        "Private state and controlled operations",
+        "Getters, setters, validation, and invariants",
+        "Aggregation through independently created objects",
+        "Composition and ownership by design",
+        "Java reachability versus conceptual lifetime (supplement)"
+      ],
+      "original_examples": [
+        "Protect an exhibit's capacity",
+        "Build a catalogue from existing exhibits",
+        "Compose a projector from internal parts"
+      ],
+      "diagrams": [
+        "Aggregation versus composition relationship diagram"
+      ],
+      "slug": "encapsulation-aggregation-and-composition",
+      "classroom": {
+        "prepare": [
+          "Review constructors, private state, rejection through exceptions and object references.",
+          "Open OwnershipDemo.java; prepare a failed change from capacity ten to zero.",
+          "Draw original and cloned arrays sharing one exhibit, then the internal Projector Lamp."
+        ],
+        "prediction": "After cloning an array, how does replacing an original slot differ from mutating a shared element?",
+        "demonstration": "Show preserved state after invariant rejection. Compare shallow copying, aggregation and composition; distinguish reachability from design ownership.",
+        "exit": "The student protects state with controlled operations and accurately explains shallow copies and object relationships."
+      }
+    },
+    {
+      "number": 22,
+      "title": "Wrappers and resizable lists",
+      "video_segments": [
+        55,
+        56
+      ],
+      "prerequisites": "Chapter 21",
+      "study_minutes": 90,
+      "sections": [
+        "Wrapper classes, boxing, unboxing, and parsing",
+        "ArrayList element types and resizing",
+        "Adding, replacing, finding, iterating, and removing",
+        "Arrays versus lists; null unboxing and removal overloads"
+      ],
+      "original_examples": [
+        "Maintain a changing list of attendance counts"
+      ],
+      "diagrams": [
+        "Array and ArrayList comparison; boxing flow"
+      ],
+      "slug": "wrapper-classes-and-arraylist",
+      "classroom": {
+        "prepare": [
+          "Review arrays, primitive/reference distinctions and the purpose of generic angle brackets.",
+          "Open AttendanceList.java; prepare a removal comparison using [1,2,1].",
+          "Explain Integer boxing/unboxing and the difference between a mutable list and List.of."
+        ],
+        "prediction": "Does remove(1) remove the value one or the element at position one? How can the intended overload be explicit?",
+        "demonstration": "Trace add, set and remove before/after state, then discuss null unboxing and safe removal.",
+        "exit": "The student selects the intended removal operation and explains wrappers, size and mutation restrictions."
+      }
+    },
+    {
+      "number": 23,
+      "title": "Exceptions and text files",
+      "video_segments": [
+        57,
+        58,
+        59
+      ],
+      "prerequisites": "Chapter 22",
+      "study_minutes": 120,
+      "sections": [
+        "Exception flow, specific catches, and finally",
+        "Checked and unchecked exceptions (supplement)",
+        "Writing text and reading it line by line",
+        "Try-with-resources, paths, and explicit character encoding",
+        "Files and Path alternatives (supplement)"
+      ],
+      "original_examples": [
+        "Recover from malformed numeric input",
+        "Write and read a UTF-8 exhibit list"
+      ],
+      "diagrams": [
+        "Normal and exceptional execution flow; I/O API comparison"
+      ],
+      "slug": "exceptions-and-text-files",
+      "classroom": {
+        "prepare": [
+          "Review calls, loops, objects and basic exception signals.",
+          "Open TextFiles.java in an empty demonstration working directory; it writes exhibits.txt.",
+          "Identify the process working directory. Prepare valid 12, malformed abc and UTF-8 text."
+        ],
+        "prediction": "Which statements are skipped after a parsing failure? Is the output path relative to the source folder or the process working directory?",
+        "demonstration": "Show a specific catch and continuation, then inspect actual file contents. Distinguish blank lines from EOF and trace resource closure.",
+        "exit": "The student explains propagation, specific recovery, encoding, working directories and try-with-resources."
+      }
+    },
+    {
+      "number": 24,
+      "title": "File-backed games and desktop audio",
+      "video_segments": [
+        60,
+        61
+      ],
+      "prerequisites": "Chapter 23",
+      "study_minutes": 150,
+      "sections": [
+        "Course project: music player; original WAV-control companion",
+        "Audio resources, Clip lifecycle, and environment requirements",
+        "Course project: hangman; original word-guessing companion",
+        "Reading a word list, tracking guesses, and ending a game"
+      ],
+      "original_examples": [
+        "Play an openly generated sample tone",
+        "Run a word-guessing round using an included original word list"
+      ],
+      "diagrams": [
+        "Audio resource lifecycle; word-game state transitions"
+      ],
+      "slug": "audio-player-and-word-game",
+      "classroom": {
+        "prepare": [
+          "Complete Chapter 23 I/O and resource cleanup.",
+          "Open WavPlayer.java and WordGame.java; check fixtures/tone.wav and fixtures/words.txt exist.",
+          "Use --inspect without an output device first. Check devices and volume before playback; prepare duplicate guesses, invalid input and an empty word list."
+        ],
+        "prediction": "Should repeating the same wrong letter cost another attempt? Does successful decoding prove anyone heard sound?",
+        "demonstration": "Inspect audio information before optional play/stop/reset controls. Trace guesses, masks and game exits through explicit state.",
+        "exit": "The student separates device-dependent behavior from pure logic and explains resource lifetime and duplicate-input rules."
+      }
+    },
+    {
+      "number": 25,
+      "title": "Dates, anonymous classes, and scheduled tasks",
+      "video_segments": [
+        62,
+        63,
+        64,
+        65
+      ],
+      "prerequisites": "Chapter 24",
+      "study_minutes": 120,
+      "sections": [
+        "LocalDate, LocalTime, LocalDateTime, Instant, and formatting",
+        "Anonymous subclasses and one-off behavior",
+        "Timer and TimerTask scheduling and cancellation",
+        "Course project: countdown timer; original short countdown companion",
+        "Clock control for repeatable examples (supplement)"
+      ],
+      "original_examples": [
+        "Format a fixed exhibition date",
+        "Run and cancel a short countdown"
+      ],
+      "diagrams": [
+        "Local versus instant timeline; scheduled task lifecycle"
+      ],
+      "slug": "dates-anonymous-classes-and-timers",
+      "classroom": {
+        "prepare": [
+          "Review interfaces, local behavior and the need to end tasks explicitly.",
+          "Open DateReport.java and Countdown.java with the fixed UTC Clock.",
+          "Try countdown argument 10 first and confirm the process exits after Done; use the default seconds only when useful."
+        ],
+        "prediction": "Why can Timer keep printing after main returns? What happens without cancel?",
+        "demonstration": "Compare local date/time with Instant, then inspect the anonymous task counter and cancellation point. Do not grade exact millisecond timing.",
+        "exit": "The student chooses time types and explains anonymous-class state and explicit timer shutdown."
+      }
+    },
+    {
+      "number": 26,
+      "title": "Generic types, maps, and enums",
+      "video_segments": [
+        66,
+        67,
+        68
+      ],
+      "prerequisites": "Chapter 25",
+      "study_minutes": 135,
+      "sections": [
+        "Type parameters, arguments, and reusable typed containers",
+        "HashMap keys, values, replacement, and traversal",
+        "Absent entries, iteration order, and equality contracts",
+        "Enum constants, fields, methods, and switches",
+        "List, Set, and Map comparison; Set examples (supplement)"
+      ],
+      "original_examples": [
+        "Create a typed storage box",
+        "Count exhibit categories",
+        "Represent reservation states as an enum"
+      ],
+      "diagrams": [
+        "Collections relationship and choice table; map key/value model"
+      ],
+      "slug": "generics-maps-and-enums",
+      "classroom": {
+        "prepare": [
+          "Review wrappers, lists, interfaces and object equality.",
+          "Open TypesAndMaps.java; prepare labels light, sound and light.",
+          "Have a List/Set/Map comparison ready; identify sets and sorted display as author supplements."
+        ],
+        "prediction": "Does putting an existing key increase map size? Why does sorted display not prove HashMap has sorted storage?",
+        "demonstration": "Trace Box<String> return typing, frequencies, uniqueness and enum switching. Separate storage order from display order.",
+        "exit": "The student chooses structures for ordering, uniqueness and keyed lookup and explains generics and enums."
+      }
+    },
+    {
+      "number": 27,
+      "title": "Threads and concurrent work",
+      "video_segments": [
+        69,
+        70
+      ],
+      "prerequisites": "Chapter 26",
+      "study_minutes": 120,
+      "sections": [
+        "Thread and Runnable",
+        "Starting, sleeping, joining, and interruption",
+        "Concurrent work and nondeterministic output",
+        "Shared state, visibility, and a small safe example (supplement)",
+        "Concurrency versus parallel execution"
+      ],
+      "original_examples": [
+        "Run two independent short progress tasks with bounded lifetimes"
+      ],
+      "diagrams": [
+        "Thread timelines; start versus direct run comparison"
+      ],
+      "slug": "threads-and-concurrent-work",
+      "classroom": {
+        "prepare": [
+          "Review Runnable/interfaces, shared objects and Chapter 25 task lifetimes.",
+          "Open WorkerDemo.java and draw main, two counters and sleeper on a timeline.",
+          "Confirm finite termination; do not use one thread-print order as a guaranteed result."
+        ],
+        "prediction": "Why can uncoordinated count++ lose updates? Does sleep prove another thread completed?",
+        "demonstration": "Compare direct run with start, then assign responsibilities to start, join, synchronized updates and interrupt. Discuss the invariant before interleavings.",
+        "exit": "The student explains waiting for completion, protecting shared updates and cooperative cancellation without promising scheduling order."
+      }
+    },
+    {
+      "number": 28,
+      "title": "Final project: a small alarm clock",
+      "video_segments": [
+        71
+      ],
+      "prerequisites": "Chapters 23–27",
+      "study_minutes": 150,
+      "sections": [
+        "Course project: alarm clock; original companion implementation",
+        "Parse and validate a target time",
+        "Coordinate waiting, user control, and audio",
+        "Release resources and handle interruption",
+        "Deterministic time checks and manual audio verification (supplement)"
+      ],
+      "original_examples": [
+        "Build a small alarm with a controllable clock and optional generated tone"
+      ],
+      "diagrams": [
+        "Alarm state machine; console, worker, and audio responsibilities"
+      ],
+      "slug": "alarm-clock-project",
+      "classroom": {
+        "prepare": [
+          "Review Chapters 23–27: parsing failures, time and thread termination.",
+          "Open AlarmClock.java; run --check, --demo and --cancel-demo as bounded silent demonstrations.",
+          "Verify fixtures/tone.wav before optional playback. Explain that the process must stay running and Enter closes it; it is not an operating-system alarm service."
+        ],
+        "prediction": "If the requested time equals now, should it ring immediately or tomorrow? Who requests cancellation and who closes resources?",
+        "demonstration": "Check target calculation with a fixed clock, then silent ringing and cancellation. Add optional audio last and inspect time, thread and resource boundaries separately.",
+        "exit": "The student explains parse → target → wait → ring/cancel → close and states the time-zone and device limits."
+      }
+    }
+  ],
+  "supplemental_reference": [
+    "All primitive types, ranges, literals, and conversions",
+    "Operators, precedence, and evaluation",
+    "Control-flow and method syntax",
+    "Strings, arrays, equality, and pass-by-value",
+    "OOP terminology and common comparisons",
+    "Exceptions and resource management",
+    "List, Set, Map, generics, and collection choice",
+    "Paths, UTF-8 text I/O, and common Java APIs",
+    "Small lambda and stream introduction, explicitly outside the mapped course",
+    "Coding conventions, compiler errors, debugging, and a small JUnit/testing introduction"
+  ],
+  "approval_date": "2026-11-14",
+  "output_format": "Markdown",
+  "classroom_structure": "prepare-teach-demonstrate-practice-recap",
+  "material_language": "English"
+}

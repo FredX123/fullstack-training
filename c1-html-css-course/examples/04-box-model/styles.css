@@ -1,0 +1,20 @@
+body {
+  margin: 2rem;
+  font-family: system-ui, sans-serif;
+}
+.tag {
+  display: inline-block;
+  width: 160px;
+  padding: 8px 12px;
+  margin: 0 10px 8px 0;
+  border: 2px solid #4a665e;
+  border-radius: 6px;
+  vertical-align: top;
+  background: #e5f1eb;
+}
+.content {
+  box-sizing: content-box;
+}
+.border {
+  box-sizing: border-box;
+}

@@ -1,0 +1,19 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 2rem;
+}
+.action {
+  padding: 8px 14px;
+  border: 1px solid #236b57;
+  border-radius: 7px;
+  font: inherit;
+  cursor: pointer;
+}
+.primary {
+  background-color: rgb(35, 107, 87);
+  color: white;
+}
+.secondary {
+  background-color: white;
+  color: #174c3d;
+}

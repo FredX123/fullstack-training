@@ -1,0 +1,24 @@
+body { margin: 1rem; font-family: system-ui, sans-serif; }
+.inbox { max-width: 34rem; }
+.message {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #b7d0c3;
+}
+.badge {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: white;
+  background: #29634e;
+}
+.copy { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.message-head { display: flex; justify-content: space-between; gap: 8px; }
+.message h2 { margin: 0; font-size: 1rem; }
+.message time { color: #3d5f51; white-space: nowrap; }
+.message p { margin: 4px 0 0; color: #3d5f51; }

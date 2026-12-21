@@ -1,0 +1,14 @@
+body {
+  margin: 2rem;
+  font-family: system-ui, sans-serif;
+  color: #20352f;
+}
+.log {
+  max-width: 32rem;
+  padding: 1rem;
+  border: 2px solid #477562;
+  background-color: #eff7f1;
+}
+.log a {
+  color: #194d3e;
+}

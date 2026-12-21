@@ -1,0 +1,57 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f4f7f2; color: #223c32; font-family: system-ui, sans-serif; }
+.masthead {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 20px;
+  color: white;
+  background: #204a3e;
+}
+.masthead a { color: inherit; }
+.brand { font-size: 1.2rem; font-weight: 700; }
+.search { flex: 1; min-width: 0; max-width: 340px; }
+.search input { width: 100%; margin-top: 4px; padding: 6px 8px; font: inherit; }
+.help { position: relative; margin-left: auto; }
+.tip {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  z-index: 1;
+  width: 12rem;
+  padding: 8px;
+  border-radius: 6px;
+  color: white;
+  background: #294b42;
+}
+.help:hover .tip, .help:focus-within .tip { display: block; }
+.shell {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 20px;
+  max-width: 1100px;
+  margin-inline: auto;
+  padding: 20px;
+}
+.categories { display: flex; flex-direction: column; gap: 8px; }
+.categories a { border-radius: 6px; padding: 8px; background: #dceadf; color: #1b493b; }
+.gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.gallery article { border: 1px solid #afc3b6; border-radius: 10px; overflow: hidden; background: white; }
+.cover { position: relative; }
+.cover img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.cover span { position: absolute; right: 8px; bottom: 8px; padding: 3px 6px; background: #203930; color: white; }
+.gallery h2 { margin: 12px 12px 5px; font-size: 1.1rem; }
+.gallery p { margin: 0 12px 12px; line-height: 1.45; }
+a:focus-visible, input:focus-visible { outline: 3px solid #b06a21; outline-offset: 3px; }
+@media (max-width: 800px) {
+  .shell { grid-template-columns: minmax(0, 1fr); }
+  .categories { flex-direction: row; flex-wrap: wrap; }
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+  .masthead { position: relative; flex-wrap: wrap; }
+  .help { position: static; }
+  .tip { right: 20px; }
+  .gallery { grid-template-columns: minmax(0, 1fr); }
+}

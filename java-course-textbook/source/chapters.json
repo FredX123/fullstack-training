@@ -1,0 +1,357 @@
+[
+  {
+    "start_time": 0,
+    "title": "1.introduction to java",
+    "end_time": 658
+  },
+  {
+    "start_time": 658,
+    "title": "2.variables",
+    "end_time": 1890
+  },
+  {
+    "start_time": 1890,
+    "title": "3.user input ⌨️",
+    "end_time": 2845
+  },
+  {
+    "start_time": 2845,
+    "title": "4.mad libs game",
+    "end_time": 3248
+  },
+  {
+    "start_time": 3248,
+    "title": "5.arithmetic",
+    "end_time": 3749
+  },
+  {
+    "start_time": 3749,
+    "title": "6.shopping cart program",
+    "end_time": 4140
+  },
+  {
+    "start_time": 4140,
+    "title": "7.if statements",
+    "end_time": 4948
+  },
+  {
+    "start_time": 4948,
+    "title": "8.random numbers",
+    "end_time": 5248
+  },
+  {
+    "start_time": 5248,
+    "title": "9.math class",
+    "end_time": 6157
+  },
+  {
+    "start_time": 6157,
+    "title": "10.printf 🖨️",
+    "end_time": 6974
+  },
+  {
+    "start_time": 6974,
+    "title": "11.compound interest calculator",
+    "end_time": 7427
+  },
+  {
+    "start_time": 7427,
+    "title": "12.nested if statements 🎟️",
+    "end_time": 7820
+  },
+  {
+    "start_time": 7820,
+    "title": "13.string methods",
+    "end_time": 8335
+  },
+  {
+    "start_time": 8335,
+    "title": "14.substrings",
+    "end_time": 8820
+  },
+  {
+    "start_time": 8820,
+    "title": "15.weight converter 🏋️",
+    "end_time": 9319
+  },
+  {
+    "start_time": 9319,
+    "title": "16.ternary operator",
+    "end_time": 9670
+  },
+  {
+    "start_time": 9670,
+    "title": "17.temperature converter 🌡️",
+    "end_time": 10145
+  },
+  {
+    "start_time": 10145,
+    "title": "18.enhanced switches",
+    "end_time": 10662
+  },
+  {
+    "start_time": 10662,
+    "title": "19.calculator program",
+    "end_time": 11398
+  },
+  {
+    "start_time": 11398,
+    "title": "20.logical operators",
+    "end_time": 12083
+  },
+  {
+    "start_time": 12083,
+    "title": "21.while loops ♾️",
+    "end_time": 12827
+  },
+  {
+    "start_time": 12827,
+    "title": "22.number guessing game",
+    "end_time": 13413
+  },
+  {
+    "start_time": 13413,
+    "title": "23.for loops",
+    "end_time": 14013
+  },
+  {
+    "start_time": 14013,
+    "title": "24.break & continue",
+    "end_time": 14145
+  },
+  {
+    "start_time": 14145,
+    "title": "25.nested loops",
+    "end_time": 14667
+  },
+  {
+    "start_time": 14667,
+    "title": "26.methods",
+    "end_time": 15591
+  },
+  {
+    "start_time": 15591,
+    "title": "27.overloaded methods",
+    "end_time": 15959
+  },
+  {
+    "start_time": 15959,
+    "title": "28.variable scope",
+    "end_time": 16257
+  },
+  {
+    "start_time": 16257,
+    "title": "29.banking program",
+    "end_time": 17486
+  },
+  {
+    "start_time": 17486,
+    "title": "30.dice roller program",
+    "end_time": 18206
+  },
+  {
+    "start_time": 18206,
+    "title": "31.arrays",
+    "end_time": 18755
+  },
+  {
+    "start_time": 18755,
+    "title": "32.enter user input into an array ➡️",
+    "end_time": 19238
+  },
+  {
+    "start_time": 19238,
+    "title": "33.search an array",
+    "end_time": 19687
+  },
+  {
+    "start_time": 19687,
+    "title": "34.varargs",
+    "end_time": 20076
+  },
+  {
+    "start_time": 20076,
+    "title": "35.2d arrays",
+    "end_time": 20653
+  },
+  {
+    "start_time": 20653,
+    "title": "36.quiz game",
+    "end_time": 21554
+  },
+  {
+    "start_time": 21554,
+    "title": "37.rock paper scissors",
+    "end_time": 22502
+  },
+  {
+    "start_time": 22502,
+    "title": "38.slot machine",
+    "end_time": 24107
+  },
+  {
+    "start_time": 24107,
+    "title": "39.object-oriented programming",
+    "end_time": 24698
+  },
+  {
+    "start_time": 24698,
+    "title": "40.constructors",
+    "end_time": 25305
+  },
+  {
+    "start_time": 25305,
+    "title": "41.overloaded constructors 🛠️",
+    "end_time": 25702
+  },
+  {
+    "start_time": 25702,
+    "title": "42.array of objects 🗃️",
+    "end_time": 26047
+  },
+  {
+    "start_time": 26047,
+    "title": "43.static",
+    "end_time": 26524
+  },
+  {
+    "start_time": 26524,
+    "title": "44.inheritance 👨‍👧‍",
+    "end_time": 27069
+  },
+  {
+    "start_time": 27069,
+    "title": "45.super",
+    "end_time": 27697
+  },
+  {
+    "start_time": 27697,
+    "title": "46.method overriding ♻️",
+    "end_time": 27968
+  },
+  {
+    "start_time": 27968,
+    "title": "47.tostring method",
+    "end_time": 28318
+  },
+  {
+    "start_time": 28318,
+    "title": "48.abstraction 🌫️",
+    "end_time": 28890
+  },
+  {
+    "start_time": 28890,
+    "title": "49.interfaces",
+    "end_time": 29264
+  },
+  {
+    "start_time": 29264,
+    "title": "50.polymorphism",
+    "end_time": 29667
+  },
+  {
+    "start_time": 29667,
+    "title": "51.runtime polymorphism 🤷‍♂️",
+    "end_time": 29975
+  },
+  {
+    "start_time": 29975,
+    "title": "52.getters and setters",
+    "end_time": 30579
+  },
+  {
+    "start_time": 30579,
+    "title": "53.aggregation",
+    "end_time": 31142
+  },
+  {
+    "start_time": 31142,
+    "title": "54.composition ⚙️",
+    "end_time": 31517
+  },
+  {
+    "start_time": 31517,
+    "title": "55.wrapper classes",
+    "end_time": 32151
+  },
+  {
+    "start_time": 32151,
+    "title": "56.arraylists",
+    "end_time": 32729
+  },
+  {
+    "start_time": 32729,
+    "title": "57.exception handling ⚠️",
+    "end_time": 33208
+  },
+  {
+    "start_time": 33208,
+    "title": "58.write files",
+    "end_time": 33718
+  },
+  {
+    "start_time": 33718,
+    "title": "59.read files",
+    "end_time": 34130
+  },
+  {
+    "start_time": 34130,
+    "title": "60.music player",
+    "end_time": 34990
+  },
+  {
+    "start_time": 34990,
+    "title": "61.hangman game",
+    "end_time": 36702
+  },
+  {
+    "start_time": 36702,
+    "title": "62.dates & times",
+    "end_time": 37224
+  },
+  {
+    "start_time": 37224,
+    "title": "63.anonymous classes 🕵️‍♂️",
+    "end_time": 37523
+  },
+  {
+    "start_time": 37523,
+    "title": "64.timertasks ⏲️",
+    "end_time": 37905
+  },
+  {
+    "start_time": 37905,
+    "title": "65.countdown timer",
+    "end_time": 38296
+  },
+  {
+    "start_time": 38296,
+    "title": "66.generics",
+    "end_time": 39129
+  },
+  {
+    "start_time": 39129,
+    "title": "67.hashmaps 🗺️",
+    "end_time": 39758
+  },
+  {
+    "start_time": 39758,
+    "title": "68.enums",
+    "end_time": 40365
+  },
+  {
+    "start_time": 40365,
+    "title": "69.threading",
+    "end_time": 40984
+  },
+  {
+    "start_time": 40984,
+    "title": "70.multithreading",
+    "end_time": 41462
+  },
+  {
+    "start_time": 41462,
+    "title": "71.alarm clock",
+    "end_time": 43200
+  }
+]

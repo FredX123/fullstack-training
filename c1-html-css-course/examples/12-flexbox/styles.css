@@ -1,0 +1,18 @@
+body { margin: 1rem; font-family: system-ui, sans-serif; }
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 600px;
+  padding: 12px;
+  background: #edf5ef;
+}
+.identity { flex: 0 0 96px; font-weight: 700; }
+.search { flex: 1; min-width: 0; }
+.search input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 6px;
+  font: inherit;
+}
+.action { flex: none; padding: 8px; font: inherit; }

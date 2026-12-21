@@ -1,0 +1,25 @@
+body { margin: 0; font-family: system-ui, sans-serif; }
+.bar {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 2;
+  box-sizing: border-box;
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 16px;
+  color: white;
+  background: #214c40;
+}
+.bar a { color: inherit; }
+main { padding: 70px 16px 16px; }
+section {
+  box-sizing: border-box;
+  min-height: 54vh;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #91a99e;
+  scroll-margin-top: 68px;
+}

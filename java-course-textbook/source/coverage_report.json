@@ -1,0 +1,797 @@
+{
+  "status": "passed",
+  "errors": [],
+  "video_chapters": 71,
+  "mapped_video_chapters": 71,
+  "textbook_chapters_proposed": 28,
+  "caption_segment_count": 15273,
+  "caption_word_count": 95874,
+  "caption_first_start": 0.199,
+  "caption_final_end": 43200.596,
+  "published_duration_seconds": 43200,
+  "project_demonstrations": [
+    {
+      "video_segment": 4,
+      "title": "mad libs game 📕"
+    },
+    {
+      "video_segment": 6,
+      "title": "shopping cart program 🛒"
+    },
+    {
+      "video_segment": 11,
+      "title": "compound interest calculator 💸"
+    },
+    {
+      "video_segment": 15,
+      "title": "weight converter 🏋️"
+    },
+    {
+      "video_segment": 17,
+      "title": "temperature converter 🌡️"
+    },
+    {
+      "video_segment": 19,
+      "title": "calculator program 🖩"
+    },
+    {
+      "video_segment": 22,
+      "title": "number guessing game 🔢"
+    },
+    {
+      "video_segment": 29,
+      "title": "banking program 💰"
+    },
+    {
+      "video_segment": 30,
+      "title": "dice roller program 🎲"
+    },
+    {
+      "video_segment": 36,
+      "title": "quiz game 💯"
+    },
+    {
+      "video_segment": 37,
+      "title": "rock paper scissors 🗿"
+    },
+    {
+      "video_segment": 38,
+      "title": "slot machine 🎰"
+    },
+    {
+      "video_segment": 60,
+      "title": "music player 🎼"
+    },
+    {
+      "video_segment": 61,
+      "title": "hangman game 🕺"
+    },
+    {
+      "video_segment": 65,
+      "title": "countdown timer ⏳"
+    },
+    {
+      "video_segment": 71,
+      "title": "alarm clock ⏰"
+    }
+  ],
+  "coverage": [
+    {
+      "video_segment": 1,
+      "title": "1.introduction to java",
+      "start_seconds": 0,
+      "end_seconds": 658,
+      "textbook_chapter": 1,
+      "caption_segments": 242,
+      "caption_words": 1596,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=0s"
+    },
+    {
+      "video_segment": 2,
+      "title": "2.variables",
+      "start_seconds": 658,
+      "end_seconds": 1890,
+      "textbook_chapter": 2,
+      "caption_segments": 418,
+      "caption_words": 2444,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=658s"
+    },
+    {
+      "video_segment": 3,
+      "title": "3.user input ⌨️",
+      "start_seconds": 1890,
+      "end_seconds": 2845,
+      "textbook_chapter": 3,
+      "caption_segments": 306,
+      "caption_words": 1949,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=1890s"
+    },
+    {
+      "video_segment": 4,
+      "title": "4.mad libs game",
+      "start_seconds": 2845,
+      "end_seconds": 3248,
+      "textbook_chapter": 3,
+      "caption_segments": 132,
+      "caption_words": 750,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=2845s"
+    },
+    {
+      "video_segment": 5,
+      "title": "5.arithmetic",
+      "start_seconds": 3248,
+      "end_seconds": 3749,
+      "textbook_chapter": 4,
+      "caption_segments": 171,
+      "caption_words": 1112,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=3248s"
+    },
+    {
+      "video_segment": 6,
+      "title": "6.shopping cart program",
+      "start_seconds": 3749,
+      "end_seconds": 4140,
+      "textbook_chapter": 4,
+      "caption_segments": 136,
+      "caption_words": 835,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=3749s"
+    },
+    {
+      "video_segment": 7,
+      "title": "7.if statements",
+      "start_seconds": 4140,
+      "end_seconds": 4948,
+      "textbook_chapter": 5,
+      "caption_segments": 271,
+      "caption_words": 1745,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=4140s"
+    },
+    {
+      "video_segment": 8,
+      "title": "8.random numbers",
+      "start_seconds": 4948,
+      "end_seconds": 5248,
+      "textbook_chapter": 5,
+      "caption_segments": 93,
+      "caption_words": 571,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=4948s"
+    },
+    {
+      "video_segment": 9,
+      "title": "9.math class",
+      "start_seconds": 5248,
+      "end_seconds": 6157,
+      "textbook_chapter": 6,
+      "caption_segments": 289,
+      "caption_words": 1752,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=5248s"
+    },
+    {
+      "video_segment": 10,
+      "title": "10.printf 🖨️",
+      "start_seconds": 6157,
+      "end_seconds": 6974,
+      "textbook_chapter": 6,
+      "caption_segments": 272,
+      "caption_words": 1595,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=6157s"
+    },
+    {
+      "video_segment": 11,
+      "title": "11.compound interest calculator",
+      "start_seconds": 6974,
+      "end_seconds": 7427,
+      "textbook_chapter": 6,
+      "caption_segments": 151,
+      "caption_words": 823,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=6974s"
+    },
+    {
+      "video_segment": 12,
+      "title": "12.nested if statements 🎟️",
+      "start_seconds": 7427,
+      "end_seconds": 7820,
+      "textbook_chapter": 7,
+      "caption_segments": 131,
+      "caption_words": 801,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=7427s"
+    },
+    {
+      "video_segment": 13,
+      "title": "13.string methods",
+      "start_seconds": 7820,
+      "end_seconds": 8335,
+      "textbook_chapter": 7,
+      "caption_segments": 171,
+      "caption_words": 1002,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=7820s"
+    },
+    {
+      "video_segment": 14,
+      "title": "14.substrings",
+      "start_seconds": 8335,
+      "end_seconds": 8820,
+      "textbook_chapter": 7,
+      "caption_segments": 164,
+      "caption_words": 1080,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=8335s"
+    },
+    {
+      "video_segment": 15,
+      "title": "15.weight converter 🏋️",
+      "start_seconds": 8820,
+      "end_seconds": 9319,
+      "textbook_chapter": 8,
+      "caption_segments": 176,
+      "caption_words": 1003,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=8820s"
+    },
+    {
+      "video_segment": 16,
+      "title": "16.ternary operator",
+      "start_seconds": 9319,
+      "end_seconds": 9670,
+      "textbook_chapter": 8,
+      "caption_segments": 116,
+      "caption_words": 727,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=9319s"
+    },
+    {
+      "video_segment": 17,
+      "title": "17.temperature converter 🌡️",
+      "start_seconds": 9670,
+      "end_seconds": 10145,
+      "textbook_chapter": 8,
+      "caption_segments": 171,
+      "caption_words": 1039,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=9670s"
+    },
+    {
+      "video_segment": 18,
+      "title": "18.enhanced switches",
+      "start_seconds": 10145,
+      "end_seconds": 10662,
+      "textbook_chapter": 9,
+      "caption_segments": 181,
+      "caption_words": 1070,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=10145s"
+    },
+    {
+      "video_segment": 19,
+      "title": "19.calculator program",
+      "start_seconds": 10662,
+      "end_seconds": 11398,
+      "textbook_chapter": 9,
+      "caption_segments": 253,
+      "caption_words": 1468,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=10662s"
+    },
+    {
+      "video_segment": 20,
+      "title": "20.logical operators",
+      "start_seconds": 11398,
+      "end_seconds": 12083,
+      "textbook_chapter": 9,
+      "caption_segments": 231,
+      "caption_words": 1414,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=11398s"
+    },
+    {
+      "video_segment": 21,
+      "title": "21.while loops ♾️",
+      "start_seconds": 12083,
+      "end_seconds": 12827,
+      "textbook_chapter": 10,
+      "caption_segments": 270,
+      "caption_words": 1737,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=12083s"
+    },
+    {
+      "video_segment": 22,
+      "title": "22.number guessing game",
+      "start_seconds": 12827,
+      "end_seconds": 13413,
+      "textbook_chapter": 10,
+      "caption_segments": 194,
+      "caption_words": 1227,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=12827s"
+    },
+    {
+      "video_segment": 23,
+      "title": "23.for loops",
+      "start_seconds": 13413,
+      "end_seconds": 14013,
+      "textbook_chapter": 11,
+      "caption_segments": 195,
+      "caption_words": 1287,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=13413s"
+    },
+    {
+      "video_segment": 24,
+      "title": "24.break & continue",
+      "start_seconds": 14013,
+      "end_seconds": 14145,
+      "textbook_chapter": 11,
+      "caption_segments": 48,
+      "caption_words": 318,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=14013s"
+    },
+    {
+      "video_segment": 25,
+      "title": "25.nested loops",
+      "start_seconds": 14145,
+      "end_seconds": 14667,
+      "textbook_chapter": 11,
+      "caption_segments": 179,
+      "caption_words": 1190,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=14145s"
+    },
+    {
+      "video_segment": 26,
+      "title": "26.methods",
+      "start_seconds": 14667,
+      "end_seconds": 15591,
+      "textbook_chapter": 12,
+      "caption_segments": 338,
+      "caption_words": 2255,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=14667s"
+    },
+    {
+      "video_segment": 27,
+      "title": "27.overloaded methods",
+      "start_seconds": 15591,
+      "end_seconds": 15959,
+      "textbook_chapter": 12,
+      "caption_segments": 138,
+      "caption_words": 843,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=15591s"
+    },
+    {
+      "video_segment": 28,
+      "title": "28.variable scope",
+      "start_seconds": 15959,
+      "end_seconds": 16257,
+      "textbook_chapter": 12,
+      "caption_segments": 111,
+      "caption_words": 739,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=15959s"
+    },
+    {
+      "video_segment": 29,
+      "title": "29.banking program",
+      "start_seconds": 16257,
+      "end_seconds": 17486,
+      "textbook_chapter": 13,
+      "caption_segments": 435,
+      "caption_words": 2687,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=16257s"
+    },
+    {
+      "video_segment": 30,
+      "title": "30.dice roller program",
+      "start_seconds": 17486,
+      "end_seconds": 18206,
+      "textbook_chapter": 13,
+      "caption_segments": 251,
+      "caption_words": 1590,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=17486s"
+    },
+    {
+      "video_segment": 31,
+      "title": "31.arrays",
+      "start_seconds": 18206,
+      "end_seconds": 18755,
+      "textbook_chapter": 14,
+      "caption_segments": 207,
+      "caption_words": 1346,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=18206s"
+    },
+    {
+      "video_segment": 32,
+      "title": "32.enter user input into an array ➡️",
+      "start_seconds": 18755,
+      "end_seconds": 19238,
+      "textbook_chapter": 14,
+      "caption_segments": 184,
+      "caption_words": 1177,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=18755s"
+    },
+    {
+      "video_segment": 33,
+      "title": "33.search an array",
+      "start_seconds": 19238,
+      "end_seconds": 19687,
+      "textbook_chapter": 14,
+      "caption_segments": 152,
+      "caption_words": 986,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=19238s"
+    },
+    {
+      "video_segment": 34,
+      "title": "34.varargs",
+      "start_seconds": 19687,
+      "end_seconds": 20076,
+      "textbook_chapter": 15,
+      "caption_segments": 145,
+      "caption_words": 917,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=19687s"
+    },
+    {
+      "video_segment": 35,
+      "title": "35.2d arrays",
+      "start_seconds": 20076,
+      "end_seconds": 20653,
+      "textbook_chapter": 15,
+      "caption_segments": 196,
+      "caption_words": 1143,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=20076s"
+    },
+    {
+      "video_segment": 36,
+      "title": "36.quiz game",
+      "start_seconds": 20653,
+      "end_seconds": 21554,
+      "textbook_chapter": 15,
+      "caption_segments": 313,
+      "caption_words": 1832,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=20653s"
+    },
+    {
+      "video_segment": 37,
+      "title": "37.rock paper scissors",
+      "start_seconds": 21554,
+      "end_seconds": 22502,
+      "textbook_chapter": 16,
+      "caption_segments": 350,
+      "caption_words": 2040,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=21554s"
+    },
+    {
+      "video_segment": 38,
+      "title": "38.slot machine",
+      "start_seconds": 22502,
+      "end_seconds": 24107,
+      "textbook_chapter": 16,
+      "caption_segments": 555,
+      "caption_words": 3520,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=22502s"
+    },
+    {
+      "video_segment": 39,
+      "title": "39.object-oriented programming",
+      "start_seconds": 24107,
+      "end_seconds": 24698,
+      "textbook_chapter": 17,
+      "caption_segments": 202,
+      "caption_words": 1263,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=24107s"
+    },
+    {
+      "video_segment": 40,
+      "title": "40.constructors",
+      "start_seconds": 24698,
+      "end_seconds": 25305,
+      "textbook_chapter": 17,
+      "caption_segments": 210,
+      "caption_words": 1321,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=24698s"
+    },
+    {
+      "video_segment": 41,
+      "title": "41.overloaded constructors 🛠️",
+      "start_seconds": 25305,
+      "end_seconds": 25702,
+      "textbook_chapter": 17,
+      "caption_segments": 132,
+      "caption_words": 768,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=25305s"
+    },
+    {
+      "video_segment": 42,
+      "title": "42.array of objects 🗃️",
+      "start_seconds": 25702,
+      "end_seconds": 26047,
+      "textbook_chapter": 18,
+      "caption_segments": 127,
+      "caption_words": 843,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=25702s"
+    },
+    {
+      "video_segment": 43,
+      "title": "43.static",
+      "start_seconds": 26047,
+      "end_seconds": 26524,
+      "textbook_chapter": 18,
+      "caption_segments": 181,
+      "caption_words": 1216,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=26047s"
+    },
+    {
+      "video_segment": 44,
+      "title": "44.inheritance 👨‍👧‍",
+      "start_seconds": 26524,
+      "end_seconds": 27069,
+      "textbook_chapter": 19,
+      "caption_segments": 188,
+      "caption_words": 1184,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=26524s"
+    },
+    {
+      "video_segment": 45,
+      "title": "45.super",
+      "start_seconds": 27069,
+      "end_seconds": 27697,
+      "textbook_chapter": 19,
+      "caption_segments": 220,
+      "caption_words": 1251,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=27069s"
+    },
+    {
+      "video_segment": 46,
+      "title": "46.method overriding ♻️",
+      "start_seconds": 27697,
+      "end_seconds": 27968,
+      "textbook_chapter": 19,
+      "caption_segments": 100,
+      "caption_words": 651,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=27697s"
+    },
+    {
+      "video_segment": 47,
+      "title": "47.tostring method",
+      "start_seconds": 27968,
+      "end_seconds": 28318,
+      "textbook_chapter": 19,
+      "caption_segments": 128,
+      "caption_words": 847,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=27968s"
+    },
+    {
+      "video_segment": 48,
+      "title": "48.abstraction 🌫️",
+      "start_seconds": 28318,
+      "end_seconds": 28890,
+      "textbook_chapter": 20,
+      "caption_segments": 205,
+      "caption_words": 1256,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=28318s"
+    },
+    {
+      "video_segment": 49,
+      "title": "49.interfaces",
+      "start_seconds": 28890,
+      "end_seconds": 29264,
+      "textbook_chapter": 20,
+      "caption_segments": 135,
+      "caption_words": 862,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=28890s"
+    },
+    {
+      "video_segment": 50,
+      "title": "50.polymorphism",
+      "start_seconds": 29264,
+      "end_seconds": 29667,
+      "textbook_chapter": 20,
+      "caption_segments": 141,
+      "caption_words": 898,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=29264s"
+    },
+    {
+      "video_segment": 51,
+      "title": "51.runtime polymorphism 🤷‍♂️",
+      "start_seconds": 29667,
+      "end_seconds": 29975,
+      "textbook_chapter": 20,
+      "caption_segments": 108,
+      "caption_words": 717,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=29667s"
+    },
+    {
+      "video_segment": 52,
+      "title": "52.getters and setters",
+      "start_seconds": 29975,
+      "end_seconds": 30579,
+      "textbook_chapter": 21,
+      "caption_segments": 220,
+      "caption_words": 1385,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=29975s"
+    },
+    {
+      "video_segment": 53,
+      "title": "53.aggregation",
+      "start_seconds": 30579,
+      "end_seconds": 31142,
+      "textbook_chapter": 21,
+      "caption_segments": 207,
+      "caption_words": 1245,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=30579s"
+    },
+    {
+      "video_segment": 54,
+      "title": "54.composition ⚙️",
+      "start_seconds": 31142,
+      "end_seconds": 31517,
+      "textbook_chapter": 21,
+      "caption_segments": 132,
+      "caption_words": 847,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=31142s"
+    },
+    {
+      "video_segment": 55,
+      "title": "55.wrapper classes",
+      "start_seconds": 31517,
+      "end_seconds": 32151,
+      "textbook_chapter": 22,
+      "caption_segments": 243,
+      "caption_words": 1588,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=31517s"
+    },
+    {
+      "video_segment": 56,
+      "title": "56.arraylists",
+      "start_seconds": 32151,
+      "end_seconds": 32729,
+      "textbook_chapter": 22,
+      "caption_segments": 215,
+      "caption_words": 1423,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=32151s"
+    },
+    {
+      "video_segment": 57,
+      "title": "57.exception handling ⚠️",
+      "start_seconds": 32729,
+      "end_seconds": 33208,
+      "textbook_chapter": 23,
+      "caption_segments": 187,
+      "caption_words": 1174,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=32729s"
+    },
+    {
+      "video_segment": 58,
+      "title": "58.write files",
+      "start_seconds": 33208,
+      "end_seconds": 33718,
+      "textbook_chapter": 23,
+      "caption_segments": 193,
+      "caption_words": 1233,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=33208s"
+    },
+    {
+      "video_segment": 59,
+      "title": "59.read files",
+      "start_seconds": 33718,
+      "end_seconds": 34130,
+      "textbook_chapter": 23,
+      "caption_segments": 163,
+      "caption_words": 1042,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=33718s"
+    },
+    {
+      "video_segment": 60,
+      "title": "60.music player",
+      "start_seconds": 34130,
+      "end_seconds": 34990,
+      "textbook_chapter": 24,
+      "caption_segments": 319,
+      "caption_words": 1981,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=34130s"
+    },
+    {
+      "video_segment": 61,
+      "title": "61.hangman game",
+      "start_seconds": 34990,
+      "end_seconds": 36702,
+      "textbook_chapter": 24,
+      "caption_segments": 635,
+      "caption_words": 4037,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=34990s"
+    },
+    {
+      "video_segment": 62,
+      "title": "62.dates & times",
+      "start_seconds": 36702,
+      "end_seconds": 37224,
+      "textbook_chapter": 25,
+      "caption_segments": 177,
+      "caption_words": 1130,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=36702s"
+    },
+    {
+      "video_segment": 63,
+      "title": "63.anonymous classes 🕵️‍♂️",
+      "start_seconds": 37224,
+      "end_seconds": 37523,
+      "textbook_chapter": 25,
+      "caption_segments": 111,
+      "caption_words": 744,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=37224s"
+    },
+    {
+      "video_segment": 64,
+      "title": "64.timertasks ⏲️",
+      "start_seconds": 37523,
+      "end_seconds": 37905,
+      "textbook_chapter": 25,
+      "caption_segments": 140,
+      "caption_words": 899,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=37523s"
+    },
+    {
+      "video_segment": 65,
+      "title": "65.countdown timer",
+      "start_seconds": 37905,
+      "end_seconds": 38296,
+      "textbook_chapter": 25,
+      "caption_segments": 146,
+      "caption_words": 969,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=37905s"
+    },
+    {
+      "video_segment": 66,
+      "title": "66.generics",
+      "start_seconds": 38296,
+      "end_seconds": 39129,
+      "textbook_chapter": 26,
+      "caption_segments": 312,
+      "caption_words": 2159,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=38296s"
+    },
+    {
+      "video_segment": 67,
+      "title": "67.hashmaps 🗺️",
+      "start_seconds": 39129,
+      "end_seconds": 39758,
+      "textbook_chapter": 26,
+      "caption_segments": 237,
+      "caption_words": 1599,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=39129s"
+    },
+    {
+      "video_segment": 68,
+      "title": "68.enums",
+      "start_seconds": 39758,
+      "end_seconds": 40365,
+      "textbook_chapter": 26,
+      "caption_segments": 214,
+      "caption_words": 1351,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=39758s"
+    },
+    {
+      "video_segment": 69,
+      "title": "69.threading",
+      "start_seconds": 40365,
+      "end_seconds": 40984,
+      "textbook_chapter": 27,
+      "caption_segments": 243,
+      "caption_words": 1609,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=40365s"
+    },
+    {
+      "video_segment": 70,
+      "title": "70.multithreading",
+      "start_seconds": 40984,
+      "end_seconds": 41462,
+      "textbook_chapter": 27,
+      "caption_segments": 167,
+      "caption_words": 1027,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=40984s"
+    },
+    {
+      "video_segment": 71,
+      "title": "71.alarm clock",
+      "start_seconds": 41462,
+      "end_seconds": 43200,
+      "textbook_chapter": 28,
+      "caption_segments": 599,
+      "caption_words": 3745,
+      "timestamp_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=41462s"
+    }
+  ],
+  "limitations": [
+    "Auto-generated captions may mistranscribe technical terms and code.",
+    "Chapter ends use the next published chapter start; they are not sentence boundaries.",
+    "All segments have captions; this does not prove every spoken word or visual action is captured.",
+    "Video pixels, on-screen code, and every transcript sentence have not been manually audited.",
+    "Source coverage is not a substitute for example and Markdown checks; see their separate reports."
+  ]
+}

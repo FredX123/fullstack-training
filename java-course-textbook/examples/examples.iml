@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/01-your-first-java-program" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/02-values-types-and-variables" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/03-console-input-and-story-generator" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/04-arithmetic-and-shopping-totals" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/05-decisions-and-random-values" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/06-math-formatting-and-growth" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/07-nested-decisions-and-strings" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/08-conversions-and-conditional-expressions" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/09-switches-calculator-and-logic" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/10-while-loops-and-guessing-game" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/11-for-loops-and-nested-repetition" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/12-methods-overloading-and-scope" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/13-balance-menu-and-dice-roller" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/14-arrays-input-and-linear-search" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/15-varargs-2d-arrays-and-quiz" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/16-rock-paper-scissors-and-symbol-game" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/17-classes-objects-and-constructors" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/18-object-arrays-and-static-members" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/19-inheritance-super-and-overriding" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/20-abstraction-interfaces-and-polymorphism" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/21-encapsulation-aggregation-and-composition" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/22-wrapper-classes-and-arraylist" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/23-exceptions-and-text-files" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/24-audio-player-and-word-game" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/25-dates-anonymous-classes-and-timers" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/26-generics-maps-and-enums" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/27-threads-and-concurrent-work" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/28-alarm-clock-project" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/supplement" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

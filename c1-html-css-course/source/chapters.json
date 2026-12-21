@@ -1,0 +1,172 @@
+[
+  {
+    "id": 1,
+    "slug": "html-basics",
+    "title": "HTML elements, buttons, and links",
+    "start": 62,
+    "end": 1062,
+    "label": "HTML Basics",
+    "scope": "Elements, tags, attributes, link targets, whitespace, and nesting",
+    "repositoryCount": 7
+  },
+  {
+    "id": 2,
+    "slug": "css-basics",
+    "title": "CSS selectors, declarations, and buttons",
+    "start": 1062,
+    "end": 2679,
+    "label": "CSS Basics",
+    "scope": "Class selectors, declarations, borders, colors, radii, and start of the cascade",
+    "repositoryCount": 6
+  },
+  {
+    "id": 3,
+    "slug": "interaction-states",
+    "title": "Hover, transitions, and shadows",
+    "start": 2679,
+    "end": 3790,
+    "label": "Hovers, Transitions, Shadows",
+    "scope": "Pseudo-classes, hover and active, opacity, transition placement, and box-shadow",
+    "repositoryCount": 6
+  },
+  {
+    "id": 4,
+    "slug": "box-model",
+    "title": "DevTools and the CSS box model",
+    "start": 3790,
+    "end": 4650,
+    "label": "Chrome DevTools & CSS Box Model",
+    "scope": "Computed values, hex colors, content, padding, borders, margins, and inline alignment",
+    "repositoryCount": 11
+  },
+  {
+    "id": 5,
+    "slug": "text-styles",
+    "title": "Text hierarchy and inline styling",
+    "start": 4650,
+    "end": 6738,
+    "label": "Text Styles",
+    "scope": "Font stacks, size, weight, line height, line breaks, spans, and text decoration",
+    "repositoryCount": 7
+  },
+  {
+    "id": 6,
+    "slug": "document-structure",
+    "title": "HTML document structure and style files",
+    "start": 6738,
+    "end": 7868,
+    "label": "The HTML Structure",
+    "scope": "Doctype, head and body, title, external CSS, paths, fonts, and project setup",
+    "repositoryCount": 4
+  },
+  {
+    "id": 7,
+    "slug": "images-and-inputs",
+    "title": "Images and text inputs",
+    "start": 7868,
+    "end": 8742,
+    "label": "Images and Text Boxes",
+    "scope": "Image sizing, object-fit, object-position, border radii, text inputs, and placeholders",
+    "repositoryCount": 7
+  },
+  {
+    "id": 8,
+    "slug": "display-and-flow",
+    "title": "Block, inline, and inline-block",
+    "start": 8742,
+    "end": 9298,
+    "label": "CSS Display Property",
+    "scope": "Normal flow, block/inline outer behavior, inline-block, and baseline alignment",
+    "repositoryCount": 5
+  },
+  {
+    "id": 9,
+    "slug": "containers",
+    "title": "Grouping content with div",
+    "start": 9298,
+    "end": 10015,
+    "label": "The div Element",
+    "scope": "Grouping, card boundaries, descendant selectors, and class reuse",
+    "repositoryCount": 8
+  },
+  {
+    "id": 10,
+    "slug": "nested-layouts",
+    "title": "Breaking cards into nested layouts",
+    "start": 10015,
+    "end": 11818,
+    "label": "Nested Layouts Technique",
+    "scope": "Page decomposition, vertical and horizontal regions, metadata, and avatar alignment",
+    "repositoryCount": 5
+  },
+  {
+    "id": 11,
+    "slug": "css-grid",
+    "title": "Grid tracks and card collections",
+    "start": 11818,
+    "end": 13438,
+    "label": "CSS Grid",
+    "scope": "Fixed and flexible tracks, fr, implicit rows, and gaps",
+    "repositoryCount": 4
+  },
+  {
+    "id": 12,
+    "slug": "flexbox",
+    "title": "Flexbox sizing and alignment",
+    "start": 13438,
+    "end": 15321,
+    "label": "Flexbox",
+    "scope": "Main/cross axes, flex basis/growth/shrinkage, justify-content, and align-items",
+    "repositoryCount": 7
+  },
+  {
+    "id": 13,
+    "slug": "nested-flexbox",
+    "title": "Independent axes in nested flexboxes",
+    "start": 15321,
+    "end": 17076,
+    "label": "Nested Flexbox",
+    "scope": "Nested groups, shrink containment, inbox rows, wrapping, and header layout",
+    "repositoryCount": 7
+  },
+  {
+    "id": 14,
+    "slug": "fixed-position",
+    "title": "Fixed positioning and stacking",
+    "start": 17076,
+    "end": 18434,
+    "label": "CSS Position",
+    "scope": "Viewport anchoring, insets, document flow, sidebar offsets, and z-index",
+    "repositoryCount": 6
+  },
+  {
+    "id": 15,
+    "slug": "absolute-position",
+    "title": "Absolute positioning and containing blocks",
+    "start": 18434,
+    "end": 20029,
+    "label": "Position Absolute and Relative",
+    "scope": "Positioned ancestors, local offsets, overlays, and badges",
+    "repositoryCount": 6
+  },
+  {
+    "id": 16,
+    "slug": "catalog-project",
+    "title": "Finish a resource catalog",
+    "start": 20029,
+    "end": 22066,
+    "label": "Finish the Project",
+    "scope": "Integrate header, sidebar, card grid, icons and tooltips in an original catalog",
+    "repositoryCount": 4
+  },
+  {
+    "id": 17,
+    "slug": "responsive-and-cascade",
+    "title": "Responsive CSS, shorthand, and semantics",
+    "start": 22066,
+    "end": 23421,
+    "label": "More CSS Features",
+    "scope": "Media queries, shorthands, inheritance, specificity, semantics, comments, and continued learning",
+    "repositoryCount": 3
+  }
+]

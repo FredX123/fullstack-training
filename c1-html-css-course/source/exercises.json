@@ -1,0 +1,850 @@
+{
+  "sources": {
+    "1": {
+      "readme": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-01/README.md",
+      "embeds": [
+        "https://user-images.githubusercontent.com/70604577/160036623-8bde6501-5ee6-4577-92a4-6ffbc02e858b.png",
+        "https://user-images.githubusercontent.com/70604577/160036632-89153aef-a2ab-40a4-9fd8-7684513deedc.png"
+      ]
+    },
+    "2": {
+      "readme": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-02/README.md",
+      "embeds": [
+        "https://user-images.githubusercontent.com/70604577/160036745-268ed519-90ae-4eb4-aa41-ad4785ee6547.png",
+        "https://user-images.githubusercontent.com/70604577/160036755-a0f635bf-9d61-4265-a3be-91f180959907.png"
+      ]
+    },
+    "3": {
+      "readme": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-03/README.md",
+      "embeds": [
+        "https://user-images.githubusercontent.com/70604577/160037789-e5e9b568-c3c8-498a-a89d-90ef57933c9d.mp4",
+        "https://user-images.githubusercontent.com/70604577/160037791-441f091f-f9c1-402c-8b16-1186e51d31de.mp4"
+      ]
+    },
+    "4": {
+      "readme": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-04/README.md",
+      "embeds": [
+        "https://user-images.githubusercontent.com/70604577/160038335-3f2aa74a-fd9e-484d-94b6-df88f66fc74d.mp4",
+        "https://user-images.githubusercontent.com/70604577/160038339-d2ba5ea8-9b23-4a60-977f-82cf3cbf6cba.mp4"
+      ]
+    },
+    "5": {
+      "readme": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-05/README.md",
+      "embeds": [
+        "https://user-images.githubusercontent.com/70604577/160038548-cd23f44e-d572-4441-9f09-9e5b363f4dce.png",
+        "https://user-images.githubusercontent.com/70604577/160038556-34f872f8-6c92-45bf-95b2-dda66e117356.png"
+      ]
+    },
+    "6": {
+      "readme": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-06/README.md",
+      "embeds": [
+        "https://user-images.githubusercontent.com/70604577/160038643-817dc585-b7f9-4b93-b2f1-8a32f8ca5b69.png"
+      ]
+    },
+    "7": {
+      "readme": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-07/README.md",
+      "embeds": [
+        "https://user-images.githubusercontent.com/70604577/160038742-a2b2c51f-aa3e-4836-8cf1-13edeab590c6.png",
+        "https://user-images.githubusercontent.com/70604577/160038752-7a64f57d-4942-4694-b427-3ad7c81c65f4.png"
+      ]
+    },
+    "8": {
+      "readme": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-08/README.md",
+      "embeds": [
+        "https://user-images.githubusercontent.com/70604577/160038872-e34429d8-6e44-4066-8a96-03f3d2a32f68.png",
+        "https://user-images.githubusercontent.com/70604577/160038875-6ac0fc2d-c2bc-4149-b48d-682bdaf603ec.png"
+      ]
+    },
+    "9": {
+      "readme": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-09/README.md",
+      "embeds": [
+        "https://user-images.githubusercontent.com/70604577/160038997-ed03dd0e-fcd7-4896-abe7-223eba485b21.png",
+        "https://user-images.githubusercontent.com/70604577/160039006-2b004fce-e1b2-4909-ab97-a374a9bd8598.png",
+        "https://user-images.githubusercontent.com/70604577/160039012-668a59ca-901c-4fcd-ba7f-aaa299df817c.png"
+      ]
+    },
+    "10": {
+      "readme": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-10/README.md",
+      "embeds": [
+        "https://user-images.githubusercontent.com/70604577/160039160-001662ec-d8c0-487c-adae-c580bc9c27cd.png",
+        "https://user-images.githubusercontent.com/70604577/160039175-36fc2add-9700-4b3c-b9c0-b915b5c605c0.png",
+        "https://user-images.githubusercontent.com/70604577/160039177-70e49366-1fca-46a5-802b-6bdeef29f2b6.png"
+      ]
+    },
+    "11": {
+      "readme": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-11/README.md",
+      "embeds": [
+        "https://user-images.githubusercontent.com/70604577/160039283-6d1d5bbd-bb5f-4a99-bacd-0816e1653b9f.png",
+        "https://user-images.githubusercontent.com/70604577/160039286-333941fe-1f01-4476-82ef-e30a932b2c39.png"
+      ]
+    },
+    "12": {
+      "readme": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-12/README.md",
+      "embeds": [
+        "https://user-images.githubusercontent.com/70604577/160039403-8309aec7-863c-4de7-b454-f20f2c9219cd.png",
+        "https://user-images.githubusercontent.com/70604577/160039412-ab647b28-bef9-4e2e-b3ee-b6e1bff5a86c.png"
+      ]
+    },
+    "13": {
+      "readme": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-13/README.md",
+      "embeds": [
+        "https://user-images.githubusercontent.com/70604577/160039515-8d5c9d4b-b738-4642-af39-24e272d22240.png",
+        "https://user-images.githubusercontent.com/70604577/160039523-bdf4b0fb-56a3-468e-a0d9-48e204ffcc89.png",
+        "https://user-images.githubusercontent.com/70604577/160039532-00c02c22-3de4-4670-804c-acc651c1348d.png"
+      ]
+    },
+    "14": {
+      "readme": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-14/README.md",
+      "embeds": [
+        "https://user-images.githubusercontent.com/70604577/160039662-c7d1f8de-29f6-447a-a476-449931665d9d.png",
+        "https://user-images.githubusercontent.com/70604577/160039664-ae856eb1-fc15-4229-9a9f-f7ea3fa09c93.png",
+        "https://user-images.githubusercontent.com/70604577/160039672-9b4235c6-9cb8-44fc-bc31-a21649af8ff5.png"
+      ]
+    },
+    "15": {
+      "readme": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-15/README.md",
+      "embeds": [
+        "https://user-images.githubusercontent.com/70604577/160039784-d4f262bf-bb99-435d-b2f2-19e601077199.png",
+        "https://user-images.githubusercontent.com/70604577/160039786-705b44e1-6173-4d02-848a-933a33c4d615.png",
+        "https://user-images.githubusercontent.com/70604577/160039790-122e1a1e-b79a-473e-93ce-42249693f5ae.png"
+      ]
+    },
+    "16": {
+      "readme": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-16/README.md",
+      "embeds": [
+        "https://user-images.githubusercontent.com/70604577/160039866-ee41bdb7-8b71-4adc-b76b-3bb07fdd916e.png",
+        "https://user-images.githubusercontent.com/70604577/160040128-095c8374-1f55-4afa-a99b-55a15143aad8.mp4"
+      ]
+    },
+    "17": {
+      "readme": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-17/README.md",
+      "embeds": [
+        "https://user-images.githubusercontent.com/70604577/160040249-40643657-777b-43dd-a69c-503af5f11ebe.png",
+        "https://user-images.githubusercontent.com/70604577/160040463-4bbba430-445d-4dc9-9b86-c4984718380e.mp4"
+      ]
+    }
+  },
+  "exercises": [
+    {
+      "id": "1a",
+      "lesson": 1,
+      "stage": "Beginner",
+      "summary": "Create one native button",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-01/1a.html"
+    },
+    {
+      "id": "1b",
+      "lesson": 1,
+      "stage": "Beginner",
+      "summary": "Place two buttons with personal labels",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-01/1b.html"
+    },
+    {
+      "id": "1c",
+      "lesson": 1,
+      "stage": "Intermediate",
+      "summary": "Mark up a greeting as a paragraph",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-01/1c.html"
+    },
+    {
+      "id": "1d",
+      "lesson": 1,
+      "stage": "Intermediate",
+      "summary": "Add a separate paragraph about your day",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-01/1d.html"
+    },
+    {
+      "id": "1e",
+      "lesson": 1,
+      "stage": "Intermediate",
+      "summary": "Link to a search website",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-01/1e.html"
+    },
+    {
+      "id": "1f",
+      "lesson": 1,
+      "stage": "Challenge",
+      "summary": "Open the search destination in a new tab",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-01/1f.html"
+    },
+    {
+      "id": "1g",
+      "lesson": 1,
+      "stage": "Challenge",
+      "summary": "Structure a product offer and its actions",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-01/1g.html"
+    },
+    {
+      "id": "2a",
+      "lesson": 2,
+      "stage": "Beginner",
+      "summary": "Style a dark ride-request action",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-02/2a.html"
+    },
+    {
+      "id": "2b",
+      "lesson": 2,
+      "stage": "Beginner",
+      "summary": "Style a round yellow basket action",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-02/2b.html"
+    },
+    {
+      "id": "2c",
+      "lesson": 2,
+      "stage": "Intermediate",
+      "summary": "Style a green registration action",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-02/2c.html"
+    },
+    {
+      "id": "2d",
+      "lesson": 2,
+      "stage": "Intermediate",
+      "summary": "Pair solid and outlined download-area controls",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-02/2d.html"
+    },
+    {
+      "id": "2e",
+      "lesson": 2,
+      "stage": "Challenge",
+      "summary": "Pair a filled application action with an outlined save action",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-02/2e.html"
+    },
+    {
+      "id": "2f",
+      "lesson": 2,
+      "stage": "Challenge",
+      "summary": "Apply color and text hierarchy to the earlier product offer",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-02/2f.html"
+    },
+    {
+      "id": "3a",
+      "lesson": 3,
+      "stage": "Beginner",
+      "summary": "Fade the dark action on hover",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-03/3a.html"
+    },
+    {
+      "id": "3b",
+      "lesson": 3,
+      "stage": "Beginner",
+      "summary": "Change the yellow action's hover color",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-03/3b.html"
+    },
+    {
+      "id": "3c",
+      "lesson": 3,
+      "stage": "Intermediate",
+      "summary": "Give the registration action a hover shadow",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-03/3c.html"
+    },
+    {
+      "id": "3d",
+      "lesson": 3,
+      "stage": "Intermediate",
+      "summary": "Give the download-area controls distinct hover fills",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-03/3d.html"
+    },
+    {
+      "id": "3e",
+      "lesson": 3,
+      "stage": "Challenge",
+      "summary": "Add hover feedback to application and save controls",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-03/3e.html"
+    },
+    {
+      "id": "3f",
+      "lesson": 3,
+      "stage": "Challenge",
+      "summary": "Add pointer and pressed feedback to the product offer",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-03/3f.html"
+    },
+    {
+      "id": "4a",
+      "lesson": 4,
+      "stage": "Beginner",
+      "summary": "Size the dark action with padding",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-04/4a.html"
+    },
+    {
+      "id": "4b",
+      "lesson": 4,
+      "stage": "Beginner",
+      "summary": "Size the yellow action with padding",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-04/4b.html"
+    },
+    {
+      "id": "4c",
+      "lesson": 4,
+      "stage": "Intermediate",
+      "summary": "Size the green action with padding",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-04/4c.html"
+    },
+    {
+      "id": "4d",
+      "lesson": 4,
+      "stage": "Intermediate",
+      "summary": "Give the paired download controls padding-based sizes",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-04/4d.html"
+    },
+    {
+      "id": "4e",
+      "lesson": 4,
+      "stage": "Intermediate",
+      "summary": "Use inner spacing on the application and save controls",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-04/4e.html"
+    },
+    {
+      "id": "4f",
+      "lesson": 4,
+      "stage": "Intermediate",
+      "summary": "Use padding for the blue posting action",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-04/4f.html"
+    },
+    {
+      "id": "4g",
+      "lesson": 4,
+      "stage": "Intermediate",
+      "summary": "Align the lesson button group and size it with padding",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-04/4g.html"
+    },
+    {
+      "id": "4h",
+      "lesson": 4,
+      "stage": "Intermediate",
+      "summary": "Arrange page links with previous and next actions",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-04/4h.html"
+    },
+    {
+      "id": "4i",
+      "lesson": 4,
+      "stage": "Intermediate",
+      "summary": "Expand padding when a control is hovered",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-04/4i.html"
+    },
+    {
+      "id": "4j",
+      "lesson": 4,
+      "stage": "Challenge",
+      "summary": "Make a raised button look pressed",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-04/4j.html"
+    },
+    {
+      "id": "4k",
+      "lesson": 4,
+      "stage": "Challenge",
+      "summary": "Trade horizontal margin for padding during hover",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-04/4k.html"
+    },
+    {
+      "id": "5a",
+      "lesson": 5,
+      "stage": "Beginner",
+      "summary": "Render bold Tahoma text",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-05/5a.html"
+    },
+    {
+      "id": "5b",
+      "lesson": 5,
+      "stage": "Beginner",
+      "summary": "Pair an Arial headline with an italic sale line",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-05/5b.html"
+    },
+    {
+      "id": "5c",
+      "lesson": 5,
+      "stage": "Intermediate",
+      "summary": "Style a Verdana course teaser and action",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-05/5c.html"
+    },
+    {
+      "id": "5d",
+      "lesson": 5,
+      "stage": "Intermediate",
+      "summary": "Center an Arial business promotion",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-05/5d.html"
+    },
+    {
+      "id": "5e",
+      "lesson": 5,
+      "stage": "Intermediate",
+      "summary": "Build a centered product announcement with multiple type scales",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-05/5e.html"
+    },
+    {
+      "id": "5f",
+      "lesson": 5,
+      "stage": "Challenge",
+      "summary": "Style a quote with distinct units and change values",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-05/5f.html"
+    },
+    {
+      "id": "5g",
+      "lesson": 5,
+      "stage": "Challenge",
+      "summary": "Style a short social message with selected inline emphasis",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-05/5g.html"
+    },
+    {
+      "id": "6a",
+      "lesson": 6,
+      "stage": "Beginner",
+      "summary": "Add the complete document shell to earlier pages",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/tree/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-06/6abc"
+    },
+    {
+      "id": "6b",
+      "lesson": 6,
+      "stage": "Beginner",
+      "summary": "Give each page a useful browser title",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/tree/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-06/6abc"
+    },
+    {
+      "id": "6c",
+      "lesson": 6,
+      "stage": "Intermediate",
+      "summary": "Move existing CSS into linked files",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/tree/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-06/6abc"
+    },
+    {
+      "id": "6d",
+      "lesson": 6,
+      "stage": "Challenge",
+      "summary": "Build a complete product announcement with external CSS and two web-font weights",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-06/6d.html"
+    },
+    {
+      "id": "7a",
+      "lesson": 7,
+      "stage": "Beginner",
+      "summary": "Round an image's corners",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-07/7a.html"
+    },
+    {
+      "id": "7b",
+      "lesson": 7,
+      "stage": "Beginner",
+      "summary": "Make a centered square image crop",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-07/7b.html"
+    },
+    {
+      "id": "7c",
+      "lesson": 7,
+      "stage": "Intermediate",
+      "summary": "Make a circular crop",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-07/7c.html"
+    },
+    {
+      "id": "7d",
+      "lesson": 7,
+      "stage": "Intermediate",
+      "summary": "Style a bordered rounded search field",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-07/7d.html"
+    },
+    {
+      "id": "7e",
+      "lesson": 7,
+      "stage": "Intermediate",
+      "summary": "Make a wider pill-shaped search field with shadow",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-07/7e.html"
+    },
+    {
+      "id": "7f",
+      "lesson": 7,
+      "stage": "Challenge",
+      "summary": "Create an email entry and consent area",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-07/7f.html"
+    },
+    {
+      "id": "7g",
+      "lesson": 7,
+      "stage": "Challenge",
+      "summary": "Align an avatar, input and posting action",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-07/7g.html"
+    },
+    {
+      "id": "8a",
+      "lesson": 8,
+      "stage": "Beginner",
+      "summary": "Stack two text fields",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-08/8a.html"
+    },
+    {
+      "id": "8b",
+      "lesson": 8,
+      "stage": "Beginner",
+      "summary": "Place a prompt beside two answer controls",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-08/8b.html"
+    },
+    {
+      "id": "8c",
+      "lesson": 8,
+      "stage": "Intermediate",
+      "summary": "Arrange a logo above a wide search field",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-08/8c.html"
+    },
+    {
+      "id": "8d",
+      "lesson": 8,
+      "stage": "Challenge",
+      "summary": "Lay out a registration mockup with adjacent name fields",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-08/8d.html"
+    },
+    {
+      "id": "8e",
+      "lesson": 8,
+      "stage": "Challenge",
+      "summary": "Lay out pickup and destination controls and two actions",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-08/8e.html"
+    },
+    {
+      "id": "9a",
+      "lesson": 9,
+      "stage": "Beginner",
+      "summary": "Create a colored square with a div",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-09/9a.html"
+    },
+    {
+      "id": "9b",
+      "lesson": 9,
+      "stage": "Beginner",
+      "summary": "Make a circle with a div",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-09/9b.html"
+    },
+    {
+      "id": "9c",
+      "lesson": 9,
+      "stage": "Intermediate",
+      "summary": "Frame a feedback prompt and its actions",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-09/9c.html"
+    },
+    {
+      "id": "9d",
+      "lesson": 9,
+      "stage": "Intermediate",
+      "summary": "Group text in a dark announcement card",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-09/9d.html"
+    },
+    {
+      "id": "9e",
+      "lesson": 9,
+      "stage": "Intermediate",
+      "summary": "Wrap the posting row in a shadowed card",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-09/9e.html"
+    },
+    {
+      "id": "9f",
+      "lesson": 9,
+      "stage": "Intermediate",
+      "summary": "Make a boxed profile summary",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-09/9f.html"
+    },
+    {
+      "id": "9g",
+      "lesson": 9,
+      "stage": "Challenge",
+      "summary": "Arrange repeated profile summaries side by side",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-09/9g.html"
+    },
+    {
+      "id": "9h",
+      "lesson": 9,
+      "stage": "Challenge",
+      "summary": "Center separate regions of a search page",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-09/9h.html"
+    },
+    {
+      "id": "10a",
+      "lesson": 10,
+      "stage": "Beginner",
+      "summary": "Sketch a profile row with portrait and action",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-10/10a-step-0.png"
+    },
+    {
+      "id": "10b",
+      "lesson": 10,
+      "stage": "Beginner",
+      "summary": "Sketch a list of profile rows",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-10/10b-step-0.png"
+    },
+    {
+      "id": "10c",
+      "lesson": 10,
+      "stage": "Intermediate",
+      "summary": "Sketch a media-preview list",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-10/10c-step-0.png"
+    },
+    {
+      "id": "10d",
+      "lesson": 10,
+      "stage": "Challenge",
+      "summary": "Sketch profile cards with a smaller portrait in the details",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-10/10d-step-0.png"
+    },
+    {
+      "id": "10e",
+      "lesson": 10,
+      "stage": "Challenge",
+      "summary": "Code the profile-card design",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-10/10e.html"
+    },
+    {
+      "id": "11a",
+      "lesson": 11,
+      "stage": "Beginner",
+      "summary": "Define two fixed column tracks",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-11/11a.html"
+    },
+    {
+      "id": "11b",
+      "lesson": 11,
+      "stage": "Beginner",
+      "summary": "Combine fixed side tracks and a flexible center",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-11/11b.html"
+    },
+    {
+      "id": "11c",
+      "lesson": 11,
+      "stage": "Intermediate",
+      "summary": "Build equal tracks with distinct row and column gaps",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-11/11c.html"
+    },
+    {
+      "id": "11d",
+      "lesson": 11,
+      "stage": "Challenge",
+      "summary": "Place profile cards in grid tracks",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-11/11d.html"
+    },
+    {
+      "id": "12a",
+      "lesson": 12,
+      "stage": "Beginner",
+      "summary": "Place two differently sized items in a flex row",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-12/12a.html"
+    },
+    {
+      "id": "12b",
+      "lesson": 12,
+      "stage": "Beginner",
+      "summary": "Make a flexible item between fixed-size neighbors",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-12/12b.html"
+    },
+    {
+      "id": "12c",
+      "lesson": 12,
+      "stage": "Intermediate",
+      "summary": "Distribute four items with space between",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-12/12c.html"
+    },
+    {
+      "id": "12d",
+      "lesson": 12,
+      "stage": "Intermediate",
+      "summary": "Align two edge items and center them vertically",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-12/12d.html"
+    },
+    {
+      "id": "12e",
+      "lesson": 12,
+      "stage": "Intermediate",
+      "summary": "Lay out notification counts in a group",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-12/12e.html"
+    },
+    {
+      "id": "12f",
+      "lesson": 12,
+      "stage": "Challenge",
+      "summary": "Build a header with a search and action",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-12/12f.html"
+    },
+    {
+      "id": "12g",
+      "lesson": 12,
+      "stage": "Challenge",
+      "summary": "Build profile rows with a follow action",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-12/12g.html"
+    },
+    {
+      "id": "13a",
+      "lesson": 13,
+      "stage": "Beginner",
+      "summary": "Center an item in an inner flexbox",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-13/13a.html"
+    },
+    {
+      "id": "13b",
+      "lesson": 13,
+      "stage": "Beginner",
+      "summary": "Split the labels of an inner row",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-13/13b.html"
+    },
+    {
+      "id": "13c",
+      "lesson": 13,
+      "stage": "Intermediate",
+      "summary": "Diagram an inbox message",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-13/13c-step-0.png"
+    },
+    {
+      "id": "13d",
+      "lesson": 13,
+      "stage": "Intermediate",
+      "summary": "Code the inbox message layout",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-13/13d.html"
+    },
+    {
+      "id": "13e",
+      "lesson": 13,
+      "stage": "Intermediate",
+      "summary": "Repeat the message in an inbox",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-13/13e.html"
+    },
+    {
+      "id": "13f",
+      "lesson": 13,
+      "stage": "Challenge",
+      "summary": "Diagram a post with an embedded preview",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-13/13f-step-0.png"
+    },
+    {
+      "id": "13g",
+      "lesson": 13,
+      "stage": "Challenge",
+      "summary": "Code the preview with nested flex rows",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-13/13g.html"
+    },
+    {
+      "id": "14a",
+      "lesson": 14,
+      "stage": "Beginner",
+      "summary": "Pin a label to the viewport corner",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-14/14a.html"
+    },
+    {
+      "id": "14b",
+      "lesson": 14,
+      "stage": "Beginner",
+      "summary": "Pin a narrow right rail",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-14/14b.html"
+    },
+    {
+      "id": "14c",
+      "lesson": 14,
+      "stage": "Intermediate",
+      "summary": "Cover the viewport with a fixed layer",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-14/14c.html"
+    },
+    {
+      "id": "14d",
+      "lesson": 14,
+      "stage": "Intermediate",
+      "summary": "Center a dialog mockup within a tinted backdrop",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-14/14d.html"
+    },
+    {
+      "id": "14e",
+      "lesson": 14,
+      "stage": "Challenge",
+      "summary": "Pin an identity and controls header",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-14/14e.html"
+    },
+    {
+      "id": "14f",
+      "lesson": 14,
+      "stage": "Challenge",
+      "summary": "Arrange adjacent fixed navigation rails",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-14/14f.html"
+    },
+    {
+      "id": "15a",
+      "lesson": 15,
+      "stage": "Beginner",
+      "summary": "Position a close marker at the upper right",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-15/15a.html"
+    },
+    {
+      "id": "15b",
+      "lesson": 15,
+      "stage": "Beginner",
+      "summary": "Pin a preview to the viewport corner",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-15/15b.html"
+    },
+    {
+      "id": "15c",
+      "lesson": 15,
+      "stage": "Intermediate",
+      "summary": "Anchor a close marker to a preview with negative offsets",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-15/15c.html"
+    },
+    {
+      "id": "15d",
+      "lesson": 15,
+      "stage": "Intermediate",
+      "summary": "Add a duration marker inside the preview",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-15/15d.html"
+    },
+    {
+      "id": "15e",
+      "lesson": 15,
+      "stage": "Challenge",
+      "summary": "Add a discount marker over a product image",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-15/15e.html"
+    },
+    {
+      "id": "15f",
+      "lesson": 15,
+      "stage": "Challenge",
+      "summary": "Add a bottom overlay with a purchase action",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/blob/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-15/15f.html"
+    },
+    {
+      "id": "16a",
+      "lesson": 16,
+      "stage": "Beginner",
+      "summary": "Add the remaining header tooltips",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/tree/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-16/16a"
+    },
+    {
+      "id": "16b",
+      "lesson": 16,
+      "stage": "Beginner",
+      "summary": "Link preview titles to their videos",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/tree/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-16/16b"
+    },
+    {
+      "id": "16c",
+      "lesson": 16,
+      "stage": "Intermediate",
+      "summary": "Link thumbnails and creator portraits",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/tree/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-16/16c"
+    },
+    {
+      "id": "16d",
+      "lesson": 16,
+      "stage": "Challenge",
+      "summary": "Show creator information in a portrait tooltip",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/tree/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-16/16d"
+    },
+    {
+      "id": "17a",
+      "lesson": 17,
+      "stage": "Beginner",
+      "summary": "Increase preview typography at wider widths",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/tree/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-17/17a"
+    },
+    {
+      "id": "17b",
+      "lesson": 17,
+      "stage": "Beginner",
+      "summary": "Extend the grid with additional video previews",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/tree/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-17/17b"
+    },
+    {
+      "id": "17c",
+      "lesson": 17,
+      "stage": "Intermediate",
+      "summary": "Reflow a wider navigation rail and its main content at very large widths",
+      "artifact": "https://github.com/SuperSimpleDev/html-css-course/tree/8831291eca1be41f55c4248aa7bc22e1f04b4d2d/1-exercise-solutions/lesson-17/17c"
+    }
+  ]
+}

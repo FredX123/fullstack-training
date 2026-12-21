@@ -1,0 +1,33 @@
+body {
+  margin: 2rem;
+  font-family: system-ui, sans-serif;
+  color: #20352f;
+}
+.report {
+  max-width: 52ch;
+  line-height: 1.55;
+}
+.label {
+  margin-bottom: 0;
+  color: #27684e;
+  font-size: .9rem;
+  font-weight: 700;
+}
+h1 {
+  margin: .2em 0;
+  font-size: 2rem;
+  line-height: 1.15;
+}
+.byline {
+  margin-top: 0;
+  font-size: .95rem;
+  font-style: italic;
+}
+.place {
+  font-weight: 650;
+}
+.notice {
+  padding: 10px;
+  background: #e6f2ea;
+  text-align: center;
+}

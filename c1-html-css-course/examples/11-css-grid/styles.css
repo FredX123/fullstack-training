@@ -1,0 +1,13 @@
+body { margin: 1rem; font-family: system-ui, sans-serif; }
+.resources {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 12px;
+  max-width: 600px;
+}
+.resources article { padding: 12px; border: 1px solid #789a88; background: #eef6f1; }
+.resources h2 { margin: 0; font-size: 1.1rem; }
+.resources p { margin: 6px 0 0; }
+@media (max-width: 560px) {
+  .resources { grid-template-columns: minmax(0, 1fr); }
+}

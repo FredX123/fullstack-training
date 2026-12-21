@@ -1,0 +1,12 @@
+body { margin: 2rem; font-family: system-ui, sans-serif; }
+.mark { background: #dceee4; }
+.inline { display: inline; width: 140px; }
+.block { display: block; }
+.chip {
+  display: inline-block;
+  width: 110px;
+  padding: 4px;
+  border: 1px solid #678c77;
+  border-radius: 5px;
+  text-align: center;
+}

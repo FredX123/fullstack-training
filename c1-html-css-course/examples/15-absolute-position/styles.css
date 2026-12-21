@@ -1,0 +1,15 @@
+body { margin: 1rem; font-family: system-ui, sans-serif; }
+.card { max-width: 320px; }
+.cover { position: relative; }
+.cover img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.tag {
+  position: absolute;
+  padding: 4px 7px;
+  border-radius: 4px;
+  background: #203930;
+  color: white;
+  font-size: .85rem;
+}
+.new { top: 8px; left: 8px; }
+.length { bottom: 8px; right: 8px; }
+h1 { font-size: 1.2rem; }

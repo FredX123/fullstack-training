@@ -1,0 +1,14 @@
+body { margin: 1rem; font-family: system-ui, sans-serif; }
+.preview {
+  max-width: 360px;
+  border: 1px solid #719281;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.cover { display: block; width: 100%; height: auto; }
+.details { padding: 10px; }
+.avatar, .metadata { display: inline-block; vertical-align: top; }
+.avatar { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; }
+.metadata { width: calc(100% - 56px); }
+.metadata h1 { margin: 0 0 6px; font-size: 1.1rem; }
+.metadata p { margin: 0 0 3px; color: #415b51; }

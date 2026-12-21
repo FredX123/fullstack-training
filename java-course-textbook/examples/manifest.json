@@ -1,0 +1,612 @@
+{
+  "java_release": 21,
+  "examples": [
+    {
+      "source": "examples/01-your-first-java-program/Welcome.java",
+      "class": "Welcome",
+      "cases": [
+        {
+          "name": "welcome",
+          "stdin": "",
+          "stdout": "Welcome to the discovery room.\nTry one idea at a time.\nAsk questions and keep experimenting.\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/02-values-types-and-variables/Registration.java",
+      "class": "Registration",
+      "cases": [
+        {
+          "name": "primitive-copy",
+          "stdin": "",
+          "stdout": "Mina: room B\nGuests: 4, earlier: 3\nHours: 1.5\nConfirmed: true\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/03-console-input-and-story-generator/SpaceStory.java",
+      "class": "SpaceStory",
+      "cases": [
+        {
+          "name": "multiword",
+          "stdin": "Mina\ncurious\nNew Earth\n",
+          "stdout": "Explorer name:\nA describing word:\nA planet:\nMina found a curious robot on New Earth.\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/03-console-input-and-story-generator/TokenAndLine.java",
+      "class": "TokenAndLine",
+      "cases": [
+        {
+          "name": "consume-newline",
+          "stdin": "19\nMina Chen\n",
+          "stdout": "Age:\nFull name:\nMina Chen is 19.\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/04-arithmetic-and-shopping-totals/TicketOrder.java",
+      "class": "TicketOrder",
+      "cases": [
+        {
+          "name": "seven",
+          "stdin": "7\n",
+          "stdout": "Ticket quantity:\nTotal cents: 8750\nComplete groups of 3: 2\nTickets left over: 1\nAverage per group: 2.3333333333333335\n"
+        },
+        {
+          "name": "empty",
+          "stdin": "0\n",
+          "stdout": "Ticket quantity:\nTotal cents: 0\nComplete groups of 3: 0\nTickets left over: 0\nAverage per group: 0.0\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/05-decisions-and-random-values/AdmissionDraw.java",
+      "class": "AdmissionDraw",
+      "cases": [
+        {
+          "name": "-1",
+          "stdin": "-1\n",
+          "stdout": "Age:\nInvalid age\nDraw: 3\n"
+        },
+        {
+          "name": "0",
+          "stdin": "0\n",
+          "stdout": "Age:\nChild admission\nDraw: 3\n"
+        },
+        {
+          "name": "11",
+          "stdin": "11\n",
+          "stdout": "Age:\nChild admission\nDraw: 3\n"
+        },
+        {
+          "name": "12",
+          "stdin": "12\n",
+          "stdout": "Age:\nStandard admission\nDraw: 3\n"
+        },
+        {
+          "name": "64",
+          "stdin": "64\n",
+          "stdout": "Age:\nStandard admission\nDraw: 3\n"
+        },
+        {
+          "name": "65",
+          "stdin": "65\n",
+          "stdout": "Age:\nSenior admission\nDraw: 3\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/06-math-formatting-and-growth/GrowthReport.java",
+      "class": "GrowthReport",
+      "cases": [
+        {
+          "name": "annual",
+          "stdin": "1000 5 1 2\n",
+          "stdout": "Principal, annual percent, compounds/year, years:\nFinal amount    1102.50\nRamp length: 5.0\nCircle area: 12.57\n"
+        },
+        {
+          "name": "bad-period",
+          "stdin": "1000 5 0 2\n",
+          "stdout": "Principal, annual percent, compounds/year, years:\nInvalid growth inputs\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/07-nested-decisions-and-strings/ContactLabel.java",
+      "class": "ContactLabel",
+      "cases": [
+        {
+          "name": "split",
+          "stdin": "  Mina@MUSEUM  \n",
+          "stdout": "Contact label (name@place):\nName: Mina\nPlace: museum\nIs admin: false\n"
+        },
+        {
+          "name": "no-domain",
+          "stdin": "Mina@\n",
+          "stdout": "Contact label (name@place):\nMissing place\n"
+        },
+        {
+          "name": "no-name",
+          "stdin": "@museum\n",
+          "stdout": "Contact label (name@place):\nMissing name or separator\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/08-conversions-and-conditional-expressions/UnitConverter.java",
+      "class": "UnitConverter",
+      "cases": [
+        {
+          "name": "kg-lb",
+          "stdin": "kg-lb 1\n",
+          "stdout": "Mode (kg-lb/lb-kg/km-mi/mi-km/c-f/f-c), then value:\n2.20 lb\n"
+        },
+        {
+          "name": "lb-kg",
+          "stdin": "lb-kg 2.2046226218\n",
+          "stdout": "Mode (kg-lb/lb-kg/km-mi/mi-km/c-f/f-c), then value:\n1.00 kg\n"
+        },
+        {
+          "name": "km-mi",
+          "stdin": "km-mi 1.609344\n",
+          "stdout": "Mode (kg-lb/lb-kg/km-mi/mi-km/c-f/f-c), then value:\n1.00 mi\n"
+        },
+        {
+          "name": "mi-km",
+          "stdin": "mi-km 1\n",
+          "stdout": "Mode (kg-lb/lb-kg/km-mi/mi-km/c-f/f-c), then value:\n1.61 km\n"
+        },
+        {
+          "name": "c-f",
+          "stdin": "c-f 0\n",
+          "stdout": "Mode (kg-lb/lb-kg/km-mi/mi-km/c-f/f-c), then value:\n32.00 F\n"
+        },
+        {
+          "name": "f-c",
+          "stdin": "f-c 212\n",
+          "stdout": "Mode (kg-lb/lb-kg/km-mi/mi-km/c-f/f-c), then value:\n100.00 C\n"
+        },
+        {
+          "name": "x",
+          "stdin": "x 1\n",
+          "stdout": "Mode (kg-lb/lb-kg/km-mi/mi-km/c-f/f-c), then value:\nUnknown conversion\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/09-switches-calculator-and-logic/Calculator.java",
+      "class": "Calculator",
+      "cases": [
+        {
+          "name": "add",
+          "stdin": "2 + 3\n",
+          "stdout": "Left number, operator, right number:\nResult: 5.00\n"
+        },
+        {
+          "name": "subtract",
+          "stdin": "2 - 3\n",
+          "stdout": "Left number, operator, right number:\nResult: -1.00\n"
+        },
+        {
+          "name": "multiply",
+          "stdin": "2 * 3\n",
+          "stdout": "Left number, operator, right number:\nResult: 6.00\n"
+        },
+        {
+          "name": "divide",
+          "stdin": "7 / 2\n",
+          "stdout": "Left number, operator, right number:\nResult: 3.50\n"
+        },
+        {
+          "name": "zero",
+          "stdin": "7 / 0\n",
+          "stdout": "Left number, operator, right number:\nCannot divide by zero\n"
+        },
+        {
+          "name": "unknown",
+          "stdin": "7 % 2\n",
+          "stdout": "Left number, operator, right number:\nUnknown operator\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/10-while-loops-and-guessing-game/GuessingGame.java",
+      "class": "GuessingGame",
+      "cases": [
+        {
+          "name": "win",
+          "stdin": "1\n",
+          "stdout": "Guess a number from 1 to 10:\nCorrect after 1 attempts\n"
+        },
+        {
+          "name": "misses",
+          "stdin": "5\n4\n3\n",
+          "stdout": "Guess a number from 1 to 10:\nLower\nLower\nLower\nRound ended; secret was 1\n"
+        },
+        {
+          "name": "out-of-range",
+          "stdin": "0\n1\n",
+          "stdout": "Guess a number from 1 to 10:\nOutside range\nCorrect after 1 attempts\n"
+        },
+        {
+          "name": "eof",
+          "stdin": "",
+          "stdout": "Guess a number from 1 to 10:\nRound ended; secret was 1\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/11-for-loops-and-nested-repetition/SeatGrid.java",
+      "class": "SeatGrid",
+      "cases": [
+        {
+          "name": "grid",
+          "stdin": "",
+          "stdout": "1:1 1:3 1:4 \n2:1 2:3 2:4 \n3:1 3:3 3:4 \nSeat 1\nSeat 2\nSeat 3\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/12-methods-overloading-and-scope/MethodWorkshop.java",
+      "class": "MethodWorkshop",
+      "cases": [
+        {
+          "name": "pass-by-value",
+          "stdin": "",
+          "stdout": "Rectangle: 14\nCircle: 12.57\nWidth: 3, first reading: 99\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/13-balance-menu-and-dice-roller/BalanceMenu.java",
+      "class": "BalanceMenu",
+      "cases": [
+        {
+          "name": "menu",
+          "stdin": "show\ndeposit 25\nwithdraw 40\nwithdraw 999\ndeposit -2\ndeposit abc\nshow\nquit\n",
+          "stdout": "Commands: show, deposit N, withdraw N, quit\nBalance: 100\nBalance: 125\nBalance: 85\nInsufficient tokens\nAmount must be positive\nAmount must be an integer\nBalance: 85\nGoodbye\n"
+        },
+        {
+          "name": "overflow",
+          "stdin": "deposit 2147483647\nshow\nquit\n",
+          "stdout": "Commands: show, deposit N, withdraw N, quit\nBalance limit reached\nBalance: 100\nGoodbye\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/13-balance-menu-and-dice-roller/DiceReport.java",
+      "class": "DiceReport",
+      "cases": [
+        {
+          "name": "three",
+          "stdin": "3\n",
+          "stdout": "Number of dice (1..20):\n3 [: .]\n4 [:: ]\n1 [ . ]\nTotal: 8\n"
+        },
+        {
+          "name": "invalid",
+          "stdin": "0\n",
+          "stdout": "Number of dice (1..20):\nInvalid dice count\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/14-arrays-input-and-linear-search/WorkshopSearch.java",
+      "class": "WorkshopSearch",
+      "cases": [
+        {
+          "name": "found",
+          "stdin": "2\nPrisms\nEchoes\nechoes\n",
+          "stdout": "Number of workshops (0..10):\nSearch for:\nFound at index 1\n"
+        },
+        {
+          "name": "empty",
+          "stdin": "0\nEchoes\n",
+          "stdout": "Number of workshops (0..10):\nSearch for:\nNot found\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/15-varargs-2d-arrays-and-quiz/ScienceQuiz.java",
+      "class": "ScienceQuiz",
+      "cases": [
+        {
+          "name": "all-correct",
+          "stdin": "1\n2\n",
+          "stdout": "Which is a star?\n1. Sun\n2. Moon\nWhat freezes at 0 C (at standard pressure)?\n1. Oxygen\n2. Water\nScore: 2/2\n"
+        },
+        {
+          "name": "all-wrong",
+          "stdin": "2\n1\n",
+          "stdout": "Which is a star?\n1. Sun\n2. Moon\nWhat freezes at 0 C (at standard pressure)?\n1. Oxygen\n2. Water\nScore: 0/2\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/16-rock-paper-scissors-and-symbol-game/RockPaperScissors.java",
+      "class": "RockPaperScissors",
+      "cases": [
+        {
+          "name": "win",
+          "stdin": "rock\nquit\n",
+          "stdout": "rock/paper/scissors, or quit:\nComputer: scissors; Win\n"
+        },
+        {
+          "name": "invalid",
+          "stdin": "water\nquit\n",
+          "stdout": "rock/paper/scissors, or quit:\nInvalid choice\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/16-rock-paper-scissors-and-symbol-game/SymbolGame.java",
+      "class": "SymbolGame",
+      "cases": [
+        {
+          "name": "pair",
+          "stdin": "5\n0\n",
+          "stdout": "Play-token bet (1..20), or 0 to stop:\nstar | sun | sun\nBalance: 25\n"
+        },
+        {
+          "name": "invalid",
+          "stdin": "21\n0\n",
+          "stdout": "Play-token bet (1..20), or 0 to stop:\nInvalid bet\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/17-classes-objects-and-constructors/ExhibitDemo.java",
+      "class": "ExhibitDemo",
+      "cases": [
+        {
+          "name": "alias",
+          "stdin": "",
+          "stdout": "Light: 1\nSound: 4\nSame object: true\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/18-object-arrays-and-static-members/BadgeDemo.java",
+      "class": "BadgeDemo",
+      "cases": [
+        {
+          "name": "null-slot",
+          "stdin": "",
+          "stdout": "Mina: 1\nLeo: 1\nCreated: 2\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/19-inheritance-super-and-overriding/NotificationDemo.java",
+      "class": "NotificationDemo",
+      "cases": [
+        {
+          "name": "dispatch",
+          "stdin": "",
+          "stdout": "SCREEN: Room open\nNotification[Room open]\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/20-abstraction-interfaces-and-polymorphism/DispatchDemo.java",
+      "class": "DispatchDemo",
+      "cases": [
+        {
+          "name": "square",
+          "stdin": "square\n",
+          "stdout": "Shape (square/circle):\nsquare area: 9.00\n"
+        },
+        {
+          "name": "circle",
+          "stdin": "circle\n",
+          "stdout": "Shape (square/circle):\ncircle area: 12.57\n"
+        },
+        {
+          "name": "unknown",
+          "stdin": "triangle\n",
+          "stdout": "Shape (square/circle):\nUnknown shape\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/21-encapsulation-aggregation-and-composition/OwnershipDemo.java",
+      "class": "OwnershipDemo",
+      "cases": [
+        {
+          "name": "invariant",
+          "stdin": "",
+          "stdout": "Prisms: 10\nCapacity must be positive\nStill: 10\nlight on\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/22-wrapper-classes-and-arraylist/AttendanceList.java",
+      "class": "AttendanceList",
+      "cases": [
+        {
+          "name": "remove-value",
+          "stdin": "",
+          "stdout": "[14, 10]\nTotal: 24\nFirst: 14\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/23-exceptions-and-text-files/TextFiles.java",
+      "class": "TextFiles",
+      "cases": [
+        {
+          "name": "valid",
+          "stdin": "12\n",
+          "stdout": "Capacity:\nRead: 12\nExhibit: Prisms\nExhibit: Echoes\n",
+          "files": {
+            "exhibits.txt": "Prisms\nEchoes\n"
+          }
+        },
+        {
+          "name": "malformed",
+          "stdin": "abc\n",
+          "stdout": "Capacity:\nCapacity must be an integer\nExhibit: Prisms\nExhibit: Echoes\n",
+          "files": {
+            "exhibits.txt": "Prisms\nEchoes\n"
+          }
+        }
+      ]
+    },
+    {
+      "source": "examples/24-audio-player-and-word-game/WavPlayer.java",
+      "class": "WavPlayer",
+      "cases": [
+        {
+          "name": "inspect",
+          "stdin": "",
+          "stdout": "Frames: 2000\nSample rate: 8000\n",
+          "args": [
+            "{fixtures}/tone.wav",
+            "--inspect"
+          ]
+        },
+        {
+          "name": "bad-format",
+          "stdin": "",
+          "stdout": "Audio unavailable: UnsupportedAudioFileException\n",
+          "args": [
+            "{fixtures}/not-audio.txt",
+            "--inspect"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "examples/24-audio-player-and-word-game/WordGame.java",
+      "class": "WordGame",
+      "cases": [
+        {
+          "name": "win",
+          "stdin": "p\nr\ni\ns\nm\n",
+          "stdout": "_____\np____\npr___\npri__\npris_\nYou win: prism; misses=0\n",
+          "args": [
+            "{fixtures}/words.txt"
+          ]
+        },
+        {
+          "name": "repeat-invalid",
+          "stdin": "p\np\n12\n",
+          "stdout": "_____\np____\nAlready guessed\np____\nEnter one letter a-z\nRound ended: prism; misses=0\n",
+          "args": [
+            "{fixtures}/words.txt"
+          ]
+        },
+        {
+          "name": "no-words",
+          "stdin": "",
+          "stdout": "Word list has no valid words\n",
+          "args": [
+            "{fixtures}/empty-words.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "examples/25-dates-anonymous-classes-and-timers/DateReport.java",
+      "class": "DateReport",
+      "cases": [
+        {
+          "name": "fixed-clock",
+          "stdin": "",
+          "stdout": "Date: 2026-11-14\nTime: 15:30\nOpening: 2026-11-15 10:00\nInstant: 2026-11-14T15:30:00Z\nTomorrow follows today: true\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/25-dates-anonymous-classes-and-timers/Countdown.java",
+      "class": "Countdown",
+      "cases": [
+        {
+          "name": "short",
+          "stdin": "",
+          "stdout": "3\n2\n1\nDone\n",
+          "args": [
+            "10"
+          ]
+        },
+        {
+          "name": "invalid",
+          "stdin": "",
+          "stdout": "Period must be 10..1000 ms\n",
+          "args": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "examples/26-generics-maps-and-enums/TypesAndMaps.java",
+      "class": "TypesAndMaps",
+      "cases": [
+        {
+          "name": "typed",
+          "stdin": "",
+          "stdout": "Box: Prisms\nlight: 2\nsound: 1\nDistinct: 2\nCONFIRMED: Ready; Admit\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/27-threads-and-concurrent-work/WorkerDemo.java",
+      "class": "WorkerDemo",
+      "cases": [
+        {
+          "name": "joined-counter",
+          "stdin": "",
+          "stdout": "Completed: 2000\nSleeper stopped: true\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/28-alarm-clock-project/AlarmClock.java",
+      "class": "AlarmClock",
+      "cases": [
+        {
+          "name": "fixed-checks",
+          "stdin": "",
+          "stdout": "Wait seconds: 5\nEqual time waits: 86400\nInvalid time rejected\n",
+          "args": [
+            "--check"
+          ]
+        },
+        {
+          "name": "bounded-ring",
+          "stdin": "",
+          "stdout": "Ringing (audio disabled).\n",
+          "args": [
+            "--demo"
+          ]
+        },
+        {
+          "name": "cancel",
+          "stdin": "",
+          "stdout": "Cancelled before ringing.\n",
+          "args": [
+            "--cancel-demo"
+          ]
+        },
+        {
+          "name": "invalid",
+          "stdin": "25:00:00\n",
+          "stdout": "Alarm time HH:mm:ss:\nInvalid time\n"
+        }
+      ]
+    },
+    {
+      "source": "examples/supplement/StreamReport.java",
+      "class": "StreamReport",
+      "cases": [
+        {
+          "name": "pipeline",
+          "stdin": "",
+          "stdout": "[ECHOES, PRISMS]\nLetters: 17\n"
+        }
+      ]
+    }
+  ]
+}

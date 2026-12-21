@@ -1,0 +1,29 @@
+body {
+  margin: 2rem;
+  font-family: system-ui, sans-serif;
+}
+.trail {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #195a48;
+  color: white;
+  text-decoration: none;
+  transition: background-color 180ms ease, box-shadow 180ms ease;
+}
+.trail:hover {
+  background-color: #28765e;
+  box-shadow: 0 4px 9px rgb(0 0 0 / 25%);
+}
+.trail:active {
+  background-color: #0a372a;
+}
+.trail:focus-visible {
+  outline: 3px solid #8c3d09;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .trail {
+    transition: none;
+  }
+}

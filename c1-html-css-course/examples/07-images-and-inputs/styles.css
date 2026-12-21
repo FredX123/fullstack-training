@@ -1,0 +1,29 @@
+body {
+  margin: 2rem;
+  font-family: system-ui, sans-serif;
+}
+.photo {
+  display: block;
+  width: min(180px, 100%);
+  height: 180px;
+  object-fit: cover;
+  object-position: 40% center;
+  border-radius: 14px;
+  background-color: #e5ede9;
+}
+label {
+  display: block;
+  margin: 16px 0 4px;
+}
+input {
+  box-sizing: border-box;
+  width: min(320px, 100%);
+  padding: 8px 12px;
+  border: 1px solid #527064;
+  border-radius: 8px;
+  font: inherit;
+}
+input:focus-visible {
+  outline: 2px solid #28664e;
+  outline-offset: 2px;
+}

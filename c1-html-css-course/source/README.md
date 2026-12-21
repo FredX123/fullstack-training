@@ -1,0 +1,9 @@
+# Source evidence and provenance
+
+[Course outline and time ranges](OUTLINE.md) · [Official exercise inventory](EXERCISES.md) · [Caption evidence](CAPTIONS.md)
+
+The rendered YouTube watch page identified **HTML & CSS Full Course - Beginner to Pro** by **SuperSimpleDev**, published **February 5, 2022**. After the pre-roll, the player showed **6:31:15**. The expanded description identifies a beginner pathway into web development, a project built across the lessons, practice after lessons, and links for solutions, source snapshots, a reference and certificate options. All chapter starts were read from the expanded description. [Video](https://www.youtube.com/watch?v=G3e-cpL7ofc)
+
+The rendered official course page linked to an exercise solutions tree and a second tree containing lesson code snapshots. The public GitHub API tree inspected in Chrome reported commit `8831291eca1be41f55c4248aa7bc22e1f04b4d2d` and `truncated: false`. The catalog uses repository paths as evidence for identifiers. [Official course](https://supersimple.dev/courses/html-css-course#exercises) · [Repository](https://github.com/SuperSimpleDev/html-css-course) · [Verified tree](https://api.github.com/repos/SuperSimpleDev/html-css-course/git/trees/8831291eca1be41f55c4248aa7bc22e1f04b4d2d?recursive=1)
+
+The official repository stores exercise prompts in lesson README embeds and solutions as HTML, CSS, walkthrough images or subdirectories. The companion distributes original teaching prose, example code, practice tasks and artwork. It links to the official prompts and solutions for attribution and follow-along. Asset and transcript files from the original course are not redistributed here. [Official reference](https://supersimpledev.github.io/references/html-css-reference.pdf) · [Publisher's detailed curriculum](https://courses.supersimple.dev/courses/html-css)
